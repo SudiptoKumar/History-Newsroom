@@ -8161,15 +8161,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/File%3AEthnographic_Museum_of_Kruja_1.jpg",
       "image_credit": "Wikimedia Commons · Andisrado · CC BY-SA 4.0"
+    },
+    "GHC-NOV-29-19": {
+      "published_at": "2026-11-28T18:40:42.517129+00:00",
+      "message_id": 1308,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AAllegheny_National_Forest_Oil_Heritage%2C_Warren%2C_Warren_County%2C_PA_HAER_PA%2C62-WAR%2C3-_%28sheet_1_of_3%29.png",
+      "image_credit": "Wikimedia Commons · Public domain"
+    },
+    "GHC-NOV-29-20": {
+      "published_at": "2026-11-28T18:41:07.609446+00:00",
+      "message_id": 1309,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3APong_%2816123960607%29.jpg",
+      "image_credit": "Wikimedia Commons · Exey Panteleev from Moscow, Russia · CC BY 2.0"
+    },
+    "GHC-NOV-29-01": {
+      "published_at": "2026-11-28T18:41:11.391304+00:00",
+      "message_id": 1310,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AMosaic_of_the_Judgment_of_Paris_%28detail%29%2C_115_-_150_AD%2C_from_Antioch_on_the_Orontes_%28Antakya%2C_Turkey%29%2C_Louvre_Museum_%2823426010720%29.jpg",
+      "image_credit": "Wikimedia Commons · Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0"
+    },
+    "GHC-NOV-29-02": {
+      "published_at": "2026-11-28T18:41:54.988929+00:00",
+      "message_id": 1311,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ARidpath%27s_history_of_the_world%3B_being_an_account_of_the_ethnic_origin%2C_primitive_estate%2C_early_migrations%2C_social_conditions_and_present_promise_of_the_principal_families_of_men_%281897%29_%2814597087397%29.jpg",
+      "image_credit": "Wikimedia Commons · Internet Archive Book Images · No restrictions"
+    },
+    "GHC-NOV-29-03": {
+      "published_at": "2026-11-28T18:42:02.429225+00:00",
+      "message_id": 1312,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ARelief_CoA_Pius_V_ceiling_Santa_Maria_in_Aracoeli%2C_Rome%2C_Italy.jpg",
+      "image_credit": "Wikimedia Commons · Jebulon · CC0"
+    },
+    "GHC-NOV-29-04": {
+      "published_at": "2026-11-28T18:42:05.231634+00:00",
+      "message_id": 1313,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ABattle_of_Swally.jpg",
+      "image_credit": "Wikimedia Commons · Unknown authorUnknown author · Public domain"
+    },
+    "GHC-NOV-29-05": {
+      "published_at": "2026-11-28T18:42:08.149459+00:00",
+      "message_id": 1314,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ANatchez_Indians_massacre_at_fort-Rosalie.jpg",
+      "image_credit": "Wikimedia Commons · wpclipart - a public domain PNG image · Public domain"
+    },
+    "GHC-NOV-29-06": {
+      "published_at": "2026-11-28T18:42:11.212476+00:00",
+      "message_id": 1315,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AAirlift_International_DC-8-63CF_at_Capodichino_%28Naples%29_Airport_26_Nov_1980_with_relief_supplies_for_Ipinia_earthquake.jpg",
+      "image_credit": "Wikimedia Commons · MSGT Don Sutherland, in his capacity as an official photographer for the US military · Public domain"
+    },
+    "GHC-NOV-29-07": {
+      "published_at": "2026-11-28T18:43:14.404527+00:00",
+      "message_id": 1316,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ASan-Juan---San-Jose-Church.jpg",
+      "image_credit": "Wikimedia Commons · [J. Murray Jordan] · Public domain"
+    },
+    "GHC-NOV-29-18": {
+      "published_at": "2026-11-28T18:43:17.474768+00:00",
+      "message_id": 1317,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AAtlas_D_with_Mercury-Atlas_5_%28Nov._29_1961%29.jpg",
+      "image_credit": "Wikimedia Commons · NASA · Public domain"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-09",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-10",
       "batch_index": 1,
@@ -8761,6 +8825,12 @@
     {
       "date": "2026-11-28",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-11-29",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
