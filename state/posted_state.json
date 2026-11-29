@@ -8231,15 +8231,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/File%3AAtlas_D_with_Mercury-Atlas_5_%28Nov._29_1961%29.jpg",
       "image_credit": "Wikimedia Commons · NASA · Public domain"
+    },
+    "GHC-NOV-29-08": {
+      "published_at": "2026-11-29T09:36:19.574585+00:00",
+      "message_id": 1318,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Zong_massacre",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-NOV-29-09": {
+      "published_at": "2026-11-29T09:36:43.607898+00:00",
+      "message_id": 1319,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ADeparture_of_H.R.H._the_Prince_Regent_of_Portugal_for_the_Brazils_%28Campaigns_of_the_British_Army_in_Portugal%2C_London%2C_1812%29_-_Henry_L%27Ev%C3%AAque%2C_F._Bartollozzi.png",
+      "image_credit": "Wikimedia Commons · Henri L'Evêque · Public domain"
+    },
+    "GHC-NOV-29-10": {
+      "published_at": "2026-11-29T09:36:48.330246+00:00",
+      "message_id": 1320,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AColina_de_las_Cruces%2C_Lituania%2C_2012-08-09%2C_DD_12.JPG",
+      "image_credit": "Wikimedia Commons · Diego Delso · CC BY-SA 3.0"
+    },
+    "GHC-NOV-29-11": {
+      "published_at": "2026-11-29T09:37:31.732614+00:00",
+      "message_id": 1321,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ABeschreibende_Darstellung_01_Olm%C3%BCtz.jpg",
+      "image_credit": "Wikimedia Commons · Ludwig Förster (1798-1863), Amédée Demarteau · Public domain"
+    },
+    "GHC-NOV-29-12": {
+      "published_at": "2026-11-29T09:37:35.753971+00:00",
+      "message_id": 1322,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ABattle_of_Washita_-_Sand_Creek_Massacre_by_Frederic_Remington.png",
+      "image_credit": "Wikimedia Commons · Frederic Remington · Public domain"
+    },
+    "GHC-NOV-29-13": {
+      "published_at": "2026-11-29T09:37:42.852235+00:00",
+      "message_id": 1323,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AMary_Constance_Blair_%281877-1955%29%2C_standing_outside_building_%283321949129%29.jpg",
+      "image_credit": "Wikimedia Commons · Smithsonian Institution from United States · No restrictions"
+    },
+    "GHC-NOV-29-14": {
+      "published_at": "2026-11-29T09:38:49.814657+00:00",
+      "message_id": 1324,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AJapan_adopts_twenty-four_equal_hours%2C_Dajo-kan_Nisshi_%28Meiji_5%2C_NDL_frame_35%29.jpg",
+      "image_credit": "Wikimedia Commons · 太政官 (Dajō-kan). Digitised by the National Diet Library of Japan. · Public domain"
+    },
+    "GHC-NOV-29-15": {
+      "published_at": "2026-11-29T09:38:54.536127+00:00",
+      "message_id": 1325,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ACitation_for_the_award_of_the_Navy_Cross_to_Rear_Admiral_Richard_E._Byrd_for_his_heroism_in_making_the_first_flight_over_the_South_Pole_on_November_29%2C_1929._-_DPLA_-_a25163e1c5d895a4b256a45e101e62e2.gif",
+      "image_credit": "Wikimedia Commons · Unknown authorUnknown author or not provided · Public domain"
+    },
+    "GHC-NOV-29-16": {
+      "published_at": "2026-11-29T09:38:59.976709+00:00",
+      "message_id": 1326,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-NOV-29-17": {
+      "published_at": "2026-11-29T09:39:05.816731+00:00",
+      "message_id": 1327,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3APalestinian_territories_under_military_control_of_Israel_Egypt_and_Jordan_1949.jpg",
+      "image_credit": "Wikimedia Commons · Survey of Palestine; Talknic · CC0"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-10",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-10",
       "batch_index": 2,
@@ -8831,6 +8895,12 @@
     {
       "date": "2026-11-29",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-11-29",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
