@@ -8427,15 +8427,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Monarchy_of_Barbados",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-1-11": {
+      "published_at": "2026-11-30T23:55:29.534382+00:00",
+      "message_id": 1346,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1964_in_the_Vietnam_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-1-12": {
+      "published_at": "2026-11-30T23:55:54.277323+00:00",
+      "message_id": 1347,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-1-13": {
+      "published_at": "2026-11-30T23:55:58.280288+00:00",
+      "message_id": 1348,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Decembrist_revolution_(Argentina)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-1-14": {
+      "published_at": "2026-11-30T23:56:44.135035+00:00",
+      "message_id": 1349,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AGeorge_McCall_Theal%2C_History_of_South_Africa_from_1795_to_1872%2C_Volume_2_%284th_ed%2C_1915%29.djvu",
+      "image_credit": "Wikimedia Commons · George McCall Theal · Public domain"
+    },
+    "GHC-DEC-1-15": {
+      "published_at": "2026-11-30T23:56:54.533827+00:00",
+      "message_id": 1350,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Treaty_on_the_Functioning_of_the_European_Union",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-1-16": {
+      "published_at": "2026-11-30T23:56:59.010776+00:00",
+      "message_id": 1351,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Timeline_of_World_War_II_(1941)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-1-17": {
+      "published_at": "2026-11-30T23:57:03.527632+00:00",
+      "message_id": 1352,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/December_1971",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-1-18": {
+      "published_at": "2026-11-30T23:57:08.483755+00:00",
+      "message_id": 1353,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/December_1916",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-1-19": {
+      "published_at": "2026-11-30T23:57:13.793892+00:00",
+      "message_id": 1354,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Women_in_the_House_of_Commons_of_the_United_Kingdom",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-1-20": {
+      "published_at": "2026-11-30T23:58:18.392642+00:00",
+      "message_id": 1355,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/United_States_involvement_in_regime_change",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-11",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-12",
       "batch_index": 1,
@@ -9027,6 +9091,12 @@
     {
       "date": "2026-11-30",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-01",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
