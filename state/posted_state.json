@@ -8357,15 +8357,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/File%3ASTS-97_Launch.jpg",
       "image_credit": "Wikimedia Commons · NASA · Public domain"
+    },
+    "GHC-NOV-30-02": {
+      "published_at": "2026-11-30T10:45:27.659133+00:00",
+      "message_id": 1336,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3APreliminaryTreatyOfParisPainting.jpg",
+      "image_credit": "Wikimedia Commons · Print by John D. Morris &amp; Co. after painting by German artist Carl Wilhelm Anton Seiler (1846-1921) · Public domain"
+    },
+    "GHC-NOV-30-03": {
+      "published_at": "2026-11-30T10:45:56.103375+00:00",
+      "message_id": 1337,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_early_modern_Italy",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-NOV-30-04": {
+      "published_at": "2026-11-30T10:46:01.963325+00:00",
+      "message_id": 1338,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1803",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-NOV-30-06": {
+      "published_at": "2026-11-30T10:46:04.366544+00:00",
+      "message_id": 1339,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ABattle_of_Sinope%2C_1853_-_ILN_1854.jpg",
+      "image_credit": "Wikimedia Commons · Unknown artistUnknown artist Illustrated London News staff, special correspondent · Public domain"
+    },
+    "GHC-NOV-30-07": {
+      "published_at": "2026-11-30T10:47:47.403859+00:00",
+      "message_id": 1340,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ABattle_of_Franklin._November_30%2C_1864-Union_%28Gen._Schofield%29_..._Conf._%28Gen._Hood%29_..._LCCN91721210.jpg",
+      "image_credit": "Wikimedia Commons · Kurz and Allison · Public domain"
+    },
+    "GHC-NOV-30-09": {
+      "published_at": "2026-11-30T10:47:50.972744+00:00",
+      "message_id": 1341,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AFuturia_Fantasia_fall_1939.djvu",
+      "image_credit": "Wikimedia Commons · Public domain"
+    },
+    "GHC-NOV-30-10": {
+      "published_at": "2026-11-30T10:47:54.599113+00:00",
+      "message_id": 1342,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AJewish_Bookstore_Aaron_Beker_No_20_Herren_Street_%2824667473050%29.jpg",
+      "image_credit": "Wikimedia Commons · Center for Jewish History, NYC · No restrictions"
+    },
+    "GHC-NOV-30-11": {
+      "published_at": "2026-11-30T10:47:56.760828+00:00",
+      "message_id": 1343,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ADamaged_USS_Minneapolis_%28CA-36%29_at_Tulagi_on_1_December_1942%2C_after_the_Battle_of_Tassafaronga_%2880-G-211215%29.jpg",
+      "image_credit": "Wikimedia Commons · Unknown authorUnknown author · Public domain"
+    },
+    "GHC-NOV-30-12": {
+      "published_at": "2026-11-30T10:47:59.665484+00:00",
+      "message_id": 1344,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3APalestine_termination_of_the_mandate_15th_May_1948.djvu",
+      "image_credit": "Wikimedia Commons · Great Britain. Colonial Office.; Great Britain. Foreign Office. · Public domain"
+    },
+    "GHC-NOV-30-13": {
+      "published_at": "2026-11-30T10:48:05.811833+00:00",
+      "message_id": 1345,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Monarchy_of_Barbados",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-11",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-11",
       "batch_index": 2,
@@ -8959,6 +9023,12 @@
       "batch_index": 2,
       "selected": 8,
       "published_now": 8
+    },
+    {
+      "date": "2026-11-30",
+      "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
     }
   ]
 }
