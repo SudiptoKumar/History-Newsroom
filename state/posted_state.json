@@ -8567,15 +8567,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Battle_of_the_Ch%27ongch%27on_River",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-2-11": {
+      "published_at": "2026-12-02T08:29:31.614851+00:00",
+      "message_id": 1366,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Timeline_of_the_Lyndon_B._Johnson_presidency_(1967)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-2-12": {
+      "published_at": "2026-12-02T08:29:57.159517+00:00",
+      "message_id": 1367,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Origins_of_the_American_Civil_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-2-13": {
+      "published_at": "2026-12-02T08:30:00.943102+00:00",
+      "message_id": 1368,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Constitution_of_the_United_Kingdom",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-2-14": {
+      "published_at": "2026-12-02T08:30:45.868881+00:00",
+      "message_id": 1369,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/United_States_involvement_in_regime_change",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-2-15": {
+      "published_at": "2026-12-02T08:30:50.287431+00:00",
+      "message_id": 1370,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Great_Depression",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-2-16": {
+      "published_at": "2026-12-02T08:30:55.505362+00:00",
+      "message_id": 1371,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ASTS-27%2C_Orbiter_Atlantis%2C_Liftoff_-_Flickr_-_NASA_on_The_Commons.jpg",
+      "image_credit": "Wikimedia Commons · NASA on The Commons · No restrictions"
+    },
+    "GHC-DEC-2-17": {
+      "published_at": "2026-12-02T08:31:01.331278+00:00",
+      "message_id": 1372,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_Space_Shuttle_missions",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-2-18": {
+      "published_at": "2026-12-02T08:31:07.426231+00:00",
+      "message_id": 1373,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ASts-53_crew.jpg",
+      "image_credit": "Wikimedia Commons · NASA · Public domain"
+    },
+    "GHC-DEC-2-19": {
+      "published_at": "2026-12-02T08:31:14.202287+00:00",
+      "message_id": 1374,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_Space_Shuttle_missions",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-2-20": {
+      "published_at": "2026-12-02T08:32:23.754531+00:00",
+      "message_id": 1375,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/First_Minister_and_Deputy_First_Minister_of_Northern_Ireland",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-13",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-13",
       "batch_index": 1,
@@ -9167,6 +9231,12 @@
     {
       "date": "2026-12-02",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-02",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
