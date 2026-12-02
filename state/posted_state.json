@@ -8637,15 +8637,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/First_Minister_and_Deputy_First_Minister_of_Northern_Ireland",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-01": {
+      "published_at": "2026-12-02T23:30:39.434840+00:00",
+      "message_id": 1376,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Battle_of_Ampfing_(1800)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-02": {
+      "published_at": "2026-12-02T23:31:06.857163+00:00",
+      "message_id": 1377,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Exploration_of_the_Moon",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-03": {
+      "published_at": "2026-12-02T23:31:16.521525+00:00",
+      "message_id": 1378,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:NH_85212-KN.jpg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-3-04": {
+      "published_at": "2026-12-02T23:31:21.741811+00:00",
+      "message_id": 1379,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1912",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-05": {
+      "published_at": "2026-12-02T23:32:08.024383+00:00",
+      "message_id": 1380,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1920",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-06": {
+      "published_at": "2026-12-02T23:32:15.581777+00:00",
+      "message_id": 1381,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_Pakistan_(1947%E2%80%93present)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-07": {
+      "published_at": "2026-12-02T23:33:22.277445+00:00",
+      "message_id": 1382,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1799",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-08": {
+      "published_at": "2026-12-02T23:33:32.441100+00:00",
+      "message_id": 1383,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:A_compilation_of_the_messages_and_speeches_of_Theodore_Roosevelt,_1901-1905_(IA_compilationroosevelt02unit).pdf",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-3-09": {
+      "published_at": "2026-12-02T23:33:40.148526+00:00",
+      "message_id": 1384,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/State_of_the_Union",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-10": {
+      "published_at": "2026-12-02T23:33:46.163688+00:00",
+      "message_id": 1385,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Greek_Civil_War",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-13",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-13",
       "batch_index": 2,
@@ -9237,6 +9301,12 @@
     {
       "date": "2026-12-02",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-03",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
