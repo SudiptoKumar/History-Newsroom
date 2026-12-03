@@ -8707,15 +8707,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Greek_Civil_War",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-11": {
+      "published_at": "2026-12-03T13:07:22.239675+00:00",
+      "message_id": 1386,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Michai%C5%82_Gorbaczow_1989.png",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-3-12": {
+      "published_at": "2026-12-03T13:07:31.120600+00:00",
+      "message_id": 1387,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Ruhollah_Khomeini%27s_return_to_Iran",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-13": {
+      "published_at": "2026-12-03T13:07:57.443465+00:00",
+      "message_id": 1388,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Bhopal_disaster",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-3-14": {
+      "published_at": "2026-12-03T13:08:06.260749+00:00",
+      "message_id": 1389,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Chehalis_Flood_01.jpg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-3-15": {
+      "published_at": "2026-12-03T13:08:12.847056+00:00",
+      "message_id": 1390,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Territorial_evolution_of_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-16": {
+      "published_at": "2026-12-03T13:09:00.388177+00:00",
+      "message_id": 1391,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1800_United_States_presidential_election",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-3-17": {
+      "published_at": "2026-12-03T13:09:05.570374+00:00",
+      "message_id": 1392,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AAustralia_and_the_Empire.djvu",
+      "image_credit": "Wikimedia Commons · Arthur Patchett Martin · Public domain"
+    },
+    "GHC-DEC-3-18": {
+      "published_at": "2026-12-03T13:09:13.204032+00:00",
+      "message_id": 1393,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Quebec_Bridge_-_Pont_de_Qu%C3%A9bec.jpg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-3-19": {
+      "published_at": "2026-12-03T13:09:19.097712+00:00",
+      "message_id": 1394,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Ottawa_Treaty_members.svg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-3-20": {
+      "published_at": "2026-12-03T13:09:26.884102+00:00",
+      "message_id": 1395,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:XCOR_EZ-Rocket",
+      "image_credit": "Wikimedia Commons"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-13",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 0
-    },
     {
       "date": "2026-10-14",
       "batch_index": 1,
@@ -9307,6 +9371,12 @@
     {
       "date": "2026-12-03",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-03",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
