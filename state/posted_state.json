@@ -8847,15 +8847,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/File:Bleak-house-knoxville-tn1.jpg",
       "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-5-11": {
+      "published_at": "2026-12-04T19:36:22.188782+00:00",
+      "message_id": 1406,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Civil_rights_movement",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-5-12": {
+      "published_at": "2026-12-04T19:36:29.208321+00:00",
+      "message_id": 1407,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Timeline_of_World_War_II_(1943)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-5-13": {
+      "published_at": "2026-12-04T19:36:55.565579+00:00",
+      "message_id": 1408,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_Presidents_of_the_United_States%2C_1789-1914%2C_v._II.djvu",
+      "image_credit": "Wikimedia Commons · James Grant Wilson (editor) · Public domain"
+    },
+    "GHC-DEC-5-14": {
+      "published_at": "2026-12-04T19:37:00.351702+00:00",
+      "message_id": 1409,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ANASA_Mobile_Command_Center.jpg",
+      "image_credit": "Wikimedia Commons · NASA · Public domain"
+    },
+    "GHC-DEC-5-15": {
+      "published_at": "2026-12-04T19:37:08.167592+00:00",
+      "message_id": 1410,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Ramon_Berenguer_I,_Count_of_Barcelona",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-5-16": {
+      "published_at": "2026-12-04T19:37:55.141093+00:00",
+      "message_id": 1411,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AMargaret_of_Angoul%C3%AAme%2C_Queen_of_Navarre_%281886%29.djvu",
+      "image_credit": "Wikimedia Commons · Agnes Mary Frances Robinson · Public domain"
+    },
+    "GHC-DEC-5-17": {
+      "published_at": "2026-12-04T19:38:00.547255+00:00",
+      "message_id": 1412,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:The_bloody_massacre_perpetrated_in_King_Street_Boston_on_March_5th_1770_by_a_party_of_the_29th_Regt._LCCN2008661777.jpg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-5-18": {
+      "published_at": "2026-12-04T19:38:06.508165+00:00",
+      "message_id": 1413,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Chincha_Islands_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-5-19": {
+      "published_at": "2026-12-04T19:38:14.793417+00:00",
+      "message_id": 1414,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Finland_in_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-5-20": {
+      "published_at": "2026-12-04T19:38:20.302507+00:00",
+      "message_id": 1415,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Elizabeth_II_of_the_United_Kingdom_by_year",
+      "image_credit": "Wikimedia Commons"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-14",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-15",
       "batch_index": 1,
@@ -9447,6 +9511,12 @@
     {
       "date": "2026-12-04",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-05",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
