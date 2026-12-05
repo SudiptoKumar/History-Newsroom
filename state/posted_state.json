@@ -8917,15 +8917,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/Category:Elizabeth_II_of_the_United_Kingdom_by_year",
       "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-5-01": {
+      "published_at": "2026-12-05T09:55:49.103702+00:00",
+      "message_id": 1416,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Map_of_earthquakes_in_Italy_1900-2017.png",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-5-02": {
+      "published_at": "2026-12-05T09:55:55.451936+00:00",
+      "message_id": 1417,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_the_Soviet_Union_(1927%E2%80%931953)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-5-03": {
+      "published_at": "2026-12-05T09:56:18.395055+00:00",
+      "message_id": 1418,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_Soviet_Socialist_Constitution_of_december_5%2C_1936.djvu",
+      "image_credit": "Wikimedia Commons · SSSR · Public domain"
+    },
+    "GHC-DEC-5-04": {
+      "published_at": "2026-12-05T09:56:22.016860+00:00",
+      "message_id": 1419,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_Medal_of_Honor_recipients_educated_at_the_United_States_Military_Academy",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-5-05": {
+      "published_at": "2026-12-05T09:57:08.671983+00:00",
+      "message_id": 1420,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Ukrainian_War_of_Independence",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-5-06": {
+      "published_at": "2026-12-05T09:58:13.627830+00:00",
+      "message_id": 1421,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Schlacht_von_Leuthen.JPG",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-5-07": {
+      "published_at": "2026-12-05T09:58:19.267584+00:00",
+      "message_id": 1422,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_wars_involving_Sri_Lanka",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-5-08": {
+      "published_at": "2026-12-05T09:58:29.897983+00:00",
+      "message_id": 1423,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:LGBTQ_history_in_the_United_Kingdom",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-5-09": {
+      "published_at": "2026-12-05T09:58:36.809993+00:00",
+      "message_id": 1424,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:1927_earthquake_in_Palestine",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-5-10": {
+      "published_at": "2026-12-05T09:58:42.446135+00:00",
+      "message_id": 1425,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:1977_visit_by_Anwar_Sadat_to_Israel",
+      "image_credit": "Wikimedia Commons"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-15",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-15",
       "batch_index": 2,
@@ -9517,6 +9581,12 @@
     {
       "date": "2026-12-05",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-05",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
