@@ -9127,15 +9127,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/List_of_coups_and_coup_attempts",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-11": {
+      "published_at": "2026-12-06T19:02:43.164902+00:00",
+      "message_id": 1446,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_people%27s_war_book%3B_history%2C_cyclopaedia_and_chronology_of_the_great_world_war_%281919%29_%2814781751102%29.jpg",
+      "image_credit": "Wikimedia Commons · Internet Archive Book Images · No restrictions"
+    },
+    "GHC-DEC-7-12": {
+      "published_at": "2026-12-06T19:03:09.770398+00:00",
+      "message_id": 1447,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Pacific_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-13": {
+      "published_at": "2026-12-06T19:03:15.296581+00:00",
+      "message_id": 1448,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Timeline_of_World_War_II_(1942)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-14": {
+      "published_at": "2026-12-06T19:03:24.820710+00:00",
+      "message_id": 1449,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1962",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-15": {
+      "published_at": "2026-12-06T19:04:13.508830+00:00",
+      "message_id": 1450,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/India%E2%80%93Pakistan_war_of_1971",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-16": {
+      "published_at": "2026-12-06T19:04:20.635177+00:00",
+      "message_id": 1451,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:1988_Armenian_earthquake.jpg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-7-17": {
+      "published_at": "2026-12-06T19:04:25.627723+00:00",
+      "message_id": 1452,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Winecoff_Hotel_fire",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-18": {
+      "published_at": "2026-12-06T19:04:30.395202+00:00",
+      "message_id": 1453,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Khabarovsk_United_Air_Group_Flight_3949",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-19": {
+      "published_at": "2026-12-06T19:04:42.627962+00:00",
+      "message_id": 1454,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:1995_in_Haiti",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-7-20": {
+      "published_at": "2026-12-06T19:04:48.614994+00:00",
+      "message_id": 1455,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Apollo_15_operations_on_the_Lunar_surface",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-16",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-17",
       "batch_index": 1,
@@ -9727,6 +9791,12 @@
     {
       "date": "2026-12-06",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-07",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
