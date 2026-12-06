@@ -9057,15 +9057,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/File%3ASpanish_Constitution.djvu",
       "image_credit": "Wikimedia Commons · Ministry of the Presidency (CIF S-2811001-C). · Attribution"
+    },
+    "GHC-DEC-6-01": {
+      "published_at": "2026-12-06T09:37:05.548990+00:00",
+      "message_id": 1436,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Blockade_of_Saint-Domingue",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-6-02": {
+      "published_at": "2026-12-06T09:37:10.775711+00:00",
+      "message_id": 1437,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Winter_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-6-03": {
+      "published_at": "2026-12-06T09:37:40.402645+00:00",
+      "message_id": 1438,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Vanguard_rocket_explodes.jpg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-6-04": {
+      "published_at": "2026-12-06T09:37:48.926812+00:00",
+      "message_id": 1439,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Independence_of_Finland",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-6-05": {
+      "published_at": "2026-12-06T09:37:56.412127+00:00",
+      "message_id": 1440,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Military_history_of_the_United_Kingdom_during_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-6-06": {
+      "published_at": "2026-12-06T09:39:41.057377+00:00",
+      "message_id": 1441,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/USS_Jacob_Jones_(DD-61)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-6-07": {
+      "published_at": "2026-12-06T09:39:48.653875+00:00",
+      "message_id": 1442,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Negotiations_to_end_apartheid_in_South_Africa",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-6-08": {
+      "published_at": "2026-12-06T09:39:59.044904+00:00",
+      "message_id": 1443,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_Venezuela",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-6-09": {
+      "published_at": "2026-12-06T09:40:06.597020+00:00",
+      "message_id": 1444,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AIV._B%C3%A9la_aranypecs%C3%A9tje.jpg",
+      "image_credit": "Wikimedia Commons · Uploaded by OrionNimrod · Public domain"
+    },
+    "GHC-DEC-6-10": {
+      "published_at": "2026-12-06T09:40:13.139991+00:00",
+      "message_id": 1445,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_coups_and_coup_attempts",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-16",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-16",
       "batch_index": 2,
@@ -9657,6 +9721,12 @@
     {
       "date": "2026-12-06",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-06",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
