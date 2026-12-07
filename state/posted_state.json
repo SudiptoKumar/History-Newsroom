@@ -9197,15 +9197,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Apollo_15_operations_on_the_Lunar_surface",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-01": {
+      "published_at": "2026-12-07T10:40:50.376518+00:00",
+      "message_id": 1456,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AExact_text_of_the_Constitution_of_the_United_States_and_the_accompanying_documents%2C_1787-1870.djvu",
+      "image_credit": "Wikimedia Commons · United States of America · Public domain"
+    },
+    "GHC-DEC-7-02": {
+      "published_at": "2026-12-07T10:41:17.785405+00:00",
+      "message_id": 1457,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Constitution_of_the_Republic_of_China",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-03": {
+      "published_at": "2026-12-07T10:41:23.604334+00:00",
+      "message_id": 1458,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1944_T%C5%8Dnankai_earthquake",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-04": {
+      "published_at": "2026-12-07T10:42:10.651378+00:00",
+      "message_id": 1459,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:HMS_Spiteful_(ship,_1899)",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-7-05": {
+      "published_at": "2026-12-07T10:42:18.527961+00:00",
+      "message_id": 1460,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:British_Aerospace_BAe-146-200A,_PSA_-_Pacific_Southwest_Airlines_AN0085277.jpg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-7-06": {
+      "published_at": "2026-12-07T10:42:24.116193+00:00",
+      "message_id": 1461,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Galileo_orbiter_arrival_at_Jupiter_(cropped).jpg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-7-07": {
+      "published_at": "2026-12-07T10:42:28.613113+00:00",
+      "message_id": 1462,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-08": {
+      "published_at": "2026-12-07T10:42:33.923359+00:00",
+      "message_id": 1463,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_Old_World_in_the_New_%281914%29.djvu",
+      "image_credit": "Wikimedia Commons · Edward Alsworth Ross · Public domain"
+    },
+    "GHC-DEC-7-09": {
+      "published_at": "2026-12-07T10:42:38.582887+00:00",
+      "message_id": 1464,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_Canada_(1763%E2%80%931867)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-7-10": {
+      "published_at": "2026-12-07T10:43:43.619575+00:00",
+      "message_id": 1465,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Ureli_Corelli_Hill",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-17",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-17",
       "batch_index": 2,
@@ -9797,6 +9861,12 @@
     {
       "date": "2026-12-07",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-07",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
