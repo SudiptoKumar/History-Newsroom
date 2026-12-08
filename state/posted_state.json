@@ -9267,15 +9267,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Ureli_Corelli_Hill",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-11": {
+      "published_at": "2026-12-08T00:19:48.879478+00:00",
+      "message_id": 1466,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Preisdent_Eisenhower_delivers_Atoms_for_Peace_proposal_(14678902765).jpg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-8-12": {
+      "published_at": "2026-12-08T00:19:54.537658+00:00",
+      "message_id": 1467,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Regional_Comprehensive_Economic_Partnership",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-13": {
+      "published_at": "2026-12-08T00:20:22.161699+00:00",
+      "message_id": 1468,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Olympic_Airways",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-8-14": {
+      "published_at": "2026-12-08T00:20:28.431472+00:00",
+      "message_id": 1469,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Charles_the_Bald",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-15": {
+      "published_at": "2026-12-08T00:20:37.182354+00:00",
+      "message_id": 1470,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:First_Intifada",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-8-16": {
+      "published_at": "2026-12-08T00:21:20.735953+00:00",
+      "message_id": 1471,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_accidents_and_incidents_involving_airliners_in_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-17": {
+      "published_at": "2026-12-08T00:21:26.206267+00:00",
+      "message_id": 1472,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Emperor_Daowu_of_Northern_Wei",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-18": {
+      "published_at": "2026-12-08T00:21:31.798342+00:00",
+      "message_id": 1473,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Moriscos",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-8-19": {
+      "published_at": "2026-12-08T00:21:37.400799+00:00",
+      "message_id": 1474,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/December_1963",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-20": {
+      "published_at": "2026-12-08T00:21:41.782889+00:00",
+      "message_id": 1475,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-17",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-18",
       "batch_index": 1,
@@ -9867,6 +9931,12 @@
     {
       "date": "2026-12-07",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-08",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
