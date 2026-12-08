@@ -9407,15 +9407,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/File:Battle_of_HK_01.jpg",
       "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-9-11": {
+      "published_at": "2026-12-08T22:13:05.511919+00:00",
+      "message_id": 1486,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ASupplement_to_the_Annals_of_Our_Time_%281871-1874%29.djvu",
+      "image_credit": "Wikimedia Commons · Joseph Irving · Public domain"
+    },
+    "GHC-DEC-9-12": {
+      "published_at": "2026-12-08T22:13:10.978007+00:00",
+      "message_id": 1487,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Space_Shuttle_Discovery",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-9-13": {
+      "published_at": "2026-12-08T22:13:35.240152+00:00",
+      "message_id": 1488,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AWe_Charge_Genocide_-_1951_-_Patterson.djvu",
+      "image_credit": "Wikimedia Commons · William L. Patterson · Public domain"
+    },
+    "GHC-DEC-9-14": {
+      "published_at": "2026-12-08T22:13:40.478078+00:00",
+      "message_id": 1489,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3APresidio_La_Bah%C3%ADa%2C_Goliad%2C_Texas_%2815640033054%29.jpg",
+      "image_credit": "Wikimedia Commons · Ken Lund from Reno, Nevada, USA · CC BY-SA 2.0"
+    },
+    "GHC-DEC-9-15": {
+      "published_at": "2026-12-08T22:14:25.165471+00:00",
+      "message_id": 1490,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Gothic_War_(535%E2%80%93554)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-9-16": {
+      "published_at": "2026-12-08T22:14:31.970036+00:00",
+      "message_id": 1491,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:History_of_Ardabil",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-9-17": {
+      "published_at": "2026-12-08T22:14:36.046837+00:00",
+      "message_id": 1492,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AOttawa%2C_the_Picturesque_City.djvu",
+      "image_credit": "Wikimedia Commons · Marion Eliza Morris (Mrs John Lorne McDougall), d. after 1919; Lawrence J. Burpee, d. 1949 · Public domain"
+    },
+    "GHC-DEC-9-18": {
+      "published_at": "2026-12-08T22:14:40.837300+00:00",
+      "message_id": 1493,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Anglo-Persian_War",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-9-19": {
+      "published_at": "2026-12-08T22:14:46.448909+00:00",
+      "message_id": 1494,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Acting_President_of_Poland",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-9-20": {
+      "published_at": "2026-12-08T22:14:50.680272+00:00",
+      "message_id": 1495,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AHistory_of_the_War_between_the_United_States_and_Mexico.djvu",
+      "image_credit": "Wikimedia Commons · John Stilwell Jenkins · Public domain"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-18",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-19",
       "batch_index": 1,
@@ -10007,6 +10071,12 @@
     {
       "date": "2026-12-08",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-09",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
