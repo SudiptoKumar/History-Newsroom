@@ -9337,15 +9337,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-01": {
+      "published_at": "2026-12-08T12:31:57.016673+00:00",
+      "message_id": 1476,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Intermediate-Range_Nuclear_Forces_Treaty",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-02": {
+      "published_at": "2026-12-08T12:32:25.289332+00:00",
+      "message_id": 1477,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:1851_in_Chile",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-8-03": {
+      "published_at": "2026-12-08T12:32:30.602346+00:00",
+      "message_id": 1478,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Asian_and_Pacific_theatre_of_World_War_I",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-04": {
+      "published_at": "2026-12-08T12:32:35.772038+00:00",
+      "message_id": 1479,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/December_1943",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-05": {
+      "published_at": "2026-12-08T12:33:24.126743+00:00",
+      "message_id": 1480,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_Russian_Revolution_%28Levine%29.djvu",
+      "image_credit": "Wikimedia Commons · 1892-1981 Isaac Don Levine · Public domain"
+    },
+    "GHC-DEC-8-06": {
+      "published_at": "2026-12-08T12:34:29.627528+00:00",
+      "message_id": 1481,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Presidency_of_Franklin_D._Roosevelt_(1941%E2%80%931945)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-07": {
+      "published_at": "2026-12-08T12:34:35.038361+00:00",
+      "message_id": 1482,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Indo%E2%80%93Pakistani_air_war_of_1971",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-08": {
+      "published_at": "2026-12-08T12:34:49.554577+00:00",
+      "message_id": 1483,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_Russia",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-09": {
+      "published_at": "2026-12-08T12:34:54.254252+00:00",
+      "message_id": 1484,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-8-10": {
+      "published_at": "2026-12-08T12:35:01.513451+00:00",
+      "message_id": 1485,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Battle_of_HK_01.jpg",
+      "image_credit": "Wikimedia Commons"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-18",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-18",
       "batch_index": 2,
@@ -9937,6 +10001,12 @@
     {
       "date": "2026-12-08",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-08",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
