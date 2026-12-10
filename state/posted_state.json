@@ -9617,15 +9617,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Military_history_of_the_Netherlands",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-01": {
+      "published_at": "2026-12-10T16:06:43.048223+00:00",
+      "message_id": 1516,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Jamshid_bin_Abdullah",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-02": {
+      "published_at": "2026-12-10T16:06:47.596628+00:00",
+      "message_id": 1517,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_United_States_Military_Academy_alumni",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-03": {
+      "published_at": "2026-12-10T16:07:53.215394+00:00",
+      "message_id": 1518,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-04": {
+      "published_at": "2026-12-10T16:07:57.131669+00:00",
+      "message_id": 1519,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Rescue_of_Jews_by_Poles_during_the_Holocaust",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-05": {
+      "published_at": "2026-12-10T16:08:04.974632+00:00",
+      "message_id": 1520,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Revolutions_of_1989",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-06": {
+      "published_at": "2026-12-10T16:09:10.899544+00:00",
+      "message_id": 1521,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Anwar_Sadat",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-07": {
+      "published_at": "2026-12-10T16:09:16.955632+00:00",
+      "message_id": 1522,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_the_United_States_(1991%E2%80%932016)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-08": {
+      "published_at": "2026-12-10T16:09:21.717362+00:00",
+      "message_id": 1523,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Siege_of_Plevna",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-09": {
+      "published_at": "2026-12-10T16:09:27.728096+00:00",
+      "message_id": 1524,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Presidency_of_Theodore_Roosevelt",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-10": {
+      "published_at": "2026-12-10T16:09:33.169727+00:00",
+      "message_id": 1525,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Philippines_campaign_(1941%E2%80%931942)",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-20",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-20",
       "batch_index": 2,
@@ -10217,6 +10281,12 @@
     {
       "date": "2026-12-10",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-10",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
