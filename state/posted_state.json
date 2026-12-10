@@ -9547,15 +9547,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/Category:P._B._S._Pinchback",
       "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-10-11": {
+      "published_at": "2026-12-10T01:17:12.000285+00:00",
+      "message_id": 1506,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Confederate_States_map_1861-12-31_to_1865-05-05_(cropped).png",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-10-12": {
+      "published_at": "2026-12-10T01:17:18.041898+00:00",
+      "message_id": 1507,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AUnited_Nations_Convention_on_the_Elimination_of_All_Forms_of_Discrimination_against_Women.djvu",
+      "image_credit": "Wikimedia Commons · United Nations General Assembly · Public domain"
+    },
+    "GHC-DEC-10-13": {
+      "published_at": "2026-12-10T01:17:47.103718+00:00",
+      "message_id": 1508,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Aden_Emergency",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-10-14": {
+      "published_at": "2026-12-10T01:17:56.179900+00:00",
+      "message_id": 1509,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-15": {
+      "published_at": "2026-12-10T01:18:03.247128+00:00",
+      "message_id": 1510,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Henry_VIII",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-16": {
+      "published_at": "2026-12-10T01:18:49.217898+00:00",
+      "message_id": 1511,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-17": {
+      "published_at": "2026-12-10T01:18:54.662813+00:00",
+      "message_id": 1512,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Rwandan_genocide",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-10-18": {
+      "published_at": "2026-12-10T01:19:00.238129+00:00",
+      "message_id": 1513,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Valdemar_of_Sweden,_Duke_of_Finland",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-10-19": {
+      "published_at": "2026-12-10T01:19:07.216875+00:00",
+      "message_id": 1514,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Maximilian_I,_Holy_Roman_Emperor",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-10-20": {
+      "published_at": "2026-12-10T01:20:13.317828+00:00",
+      "message_id": 1515,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Military_history_of_the_Netherlands",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-19",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-20",
       "batch_index": 1,
@@ -10147,6 +10211,12 @@
     {
       "date": "2026-12-09",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-10",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
