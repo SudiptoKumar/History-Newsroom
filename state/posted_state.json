@@ -9757,15 +9757,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/United_States_and_the_Paris_Agreement",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-01": {
+      "published_at": "2026-12-11T17:18:29.560351+00:00",
+      "message_id": 1536,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Eastern_theater_of_the_American_Civil_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-02": {
+      "published_at": "2026-12-11T17:18:57.106823+00:00",
+      "message_id": 1537,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:The_Burning_of_Cork_(9713428703).jpg",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-11-03": {
+      "published_at": "2026-12-11T17:19:04.872574+00:00",
+      "message_id": 1538,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category%3AEl_Mozote",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-11-04": {
+      "published_at": "2026-12-11T17:19:11.008056+00:00",
+      "message_id": 1539,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Second_Boer_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-05": {
+      "published_at": "2026-12-11T17:19:57.004722+00:00",
+      "message_id": 1540,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Mexican_Drug_War",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-11-06": {
+      "published_at": "2026-12-11T17:20:04.547261+00:00",
+      "message_id": 1541,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Allied_naval_bombardments_of_Japan_during_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-07": {
+      "published_at": "2026-12-11T17:20:11.982198+00:00",
+      "message_id": 1542,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Paraguayan_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-08": {
+      "published_at": "2026-12-11T17:21:17.734949+00:00",
+      "message_id": 1543,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Monarchy_of_Ireland",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-09": {
+      "published_at": "2026-12-11T17:21:24.470523+00:00",
+      "message_id": 1544,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/First_Chechen_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-10": {
+      "published_at": "2026-12-11T17:21:30.704827+00:00",
+      "message_id": 1545,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1948_Arab%E2%80%93Israeli_War",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-21",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-21",
       "batch_index": 2,
@@ -10357,6 +10421,12 @@
     {
       "date": "2026-12-11",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-11",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
