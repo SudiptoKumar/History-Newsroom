@@ -9687,15 +9687,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Philippines_campaign_(1941%E2%80%931942)",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-11": {
+      "published_at": "2026-12-11T04:09:19.725513+00:00",
+      "message_id": 1526,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Insurgency_Maghreb.png",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-11-12": {
+      "published_at": "2026-12-11T04:09:26.191028+00:00",
+      "message_id": 1527,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/World_War_I",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-13": {
+      "published_at": "2026-12-11T04:09:52.850585+00:00",
+      "message_id": 1528,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_antisemitism_in_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-14": {
+      "published_at": "2026-12-11T04:09:56.755535+00:00",
+      "message_id": 1529,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_War_Illustrated_Album_De_Luxe%3B_the_Story_of_the_Great_European_War_Told_by_Camera%2C_Pen_and_Pencil%2C_1915_%28volume_II%29_-_The_Winter_Campaign%2C_1914-15.djvu",
+      "image_credit": "Wikimedia Commons · Sir John Alexander Hammerton · Public domain"
+    },
+    "GHC-DEC-11-15": {
+      "published_at": "2026-12-11T04:10:42.151660+00:00",
+      "message_id": 1530,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Treaty_of_Benavente",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-16": {
+      "published_at": "2026-12-11T04:10:48.199194+00:00",
+      "message_id": 1531,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Trial_of_Louis_XVI",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-17": {
+      "published_at": "2026-12-11T04:10:52.819901+00:00",
+      "message_id": 1532,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1988_Soviet_Air_Force_Leninakan_Il-76_crash",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-18": {
+      "published_at": "2026-12-11T04:10:58.628045+00:00",
+      "message_id": 1533,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_Byzantine_emperors",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-11-19": {
+      "published_at": "2026-12-11T04:11:03.427957+00:00",
+      "message_id": 1534,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3APhotograph_of_President_Truman_in_the_Oval_Office%2C_receiving_a_report_to_the_nation_on_the_work_of_the_United_Nations..._-_NARA_-_200140.jpg",
+      "image_credit": "Wikimedia Commons · Abbie Rowe · Public domain"
+    },
+    "GHC-DEC-11-20": {
+      "published_at": "2026-12-11T04:11:07.729276+00:00",
+      "message_id": 1535,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/United_States_and_the_Paris_Agreement",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-20",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-21",
       "batch_index": 1,
@@ -10287,6 +10351,12 @@
     {
       "date": "2026-12-10",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-11",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
