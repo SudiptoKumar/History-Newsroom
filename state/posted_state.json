@@ -9827,15 +9827,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/1948_Arab%E2%80%93Israeli_War",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-12-11": {
+      "published_at": "2026-12-12T03:57:42.943614+00:00",
+      "message_id": 1546,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:United_Nations_in_1946",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-12-12": {
+      "published_at": "2026-12-12T03:57:49.000456+00:00",
+      "message_id": 1547,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Territorial_evolution_of_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-12-13": {
+      "published_at": "2026-12-12T03:58:13.766617+00:00",
+      "message_id": 1548,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1979",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-12-14": {
+      "published_at": "2026-12-12T03:58:19.313393+00:00",
+      "message_id": 1549,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-12-15": {
+      "published_at": "2026-12-12T03:59:06.137670+00:00",
+      "message_id": 1550,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Philippines_in_the_1990s",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-12-16": {
+      "published_at": "2026-12-12T03:59:12.267692+00:00",
+      "message_id": 1551,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_disasters_in_the_United_States_by_death_toll",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-12-17": {
+      "published_at": "2026-12-12T03:59:16.902052+00:00",
+      "message_id": 1552,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThreats_to_the_peaceful_observance_of_the_bicentennial.djvu",
+      "image_credit": "Wikimedia Commons · United States. Congress. Senate. Committee on the Judiciary. Subcommittee to Investigate the Administration of the Internal Security Act and Other Internal Security Laws · Public domain"
+    },
+    "GHC-DEC-12-18": {
+      "published_at": "2026-12-12T03:59:22.634262+00:00",
+      "message_id": 1553,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Arrow_Air_Flight_1285",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-12-19": {
+      "published_at": "2026-12-12T03:59:29.520429+00:00",
+      "message_id": 1554,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Lebensborn",
+      "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-12-20": {
+      "published_at": "2026-12-12T03:59:35.669391+00:00",
+      "message_id": 1555,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Phong_Nha-Ke_Bang_National_Park",
+      "image_credit": "Wikimedia Commons"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-21",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-22",
       "batch_index": 1,
@@ -10427,6 +10491,12 @@
     {
       "date": "2026-12-11",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-12",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
