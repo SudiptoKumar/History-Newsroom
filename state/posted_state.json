@@ -9897,15 +9897,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/Category:Phong_Nha-Ke_Bang_National_Park",
       "image_credit": "Wikimedia Commons"
+    },
+    "GHC-DEC-12-01": {
+      "published_at": "2026-12-12T16:12:39.799569+00:00",
+      "message_id": 1556,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Winter_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-12-02": {
+      "published_at": "2026-12-12T16:13:04.685016+00:00",
+      "message_id": 1557,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-12-03": {
+      "published_at": "2026-12-12T16:13:08.126822+00:00",
+      "message_id": 1558,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AU.S.S._Cairo_Strong_but_not_Invincible_%287393968188%29.jpg",
+      "image_credit": "Wikimedia Commons · TradingCardsNPS · CC BY 2.0"
+    },
+    "GHC-DEC-12-04": {
+      "published_at": "2026-12-12T16:13:52.165585+00:00",
+      "message_id": 1559,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-12-05": {
+      "published_at": "2026-12-12T16:13:57.160470+00:00",
+      "message_id": 1560,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1911_Revolution",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-12-06": {
+      "published_at": "2026-12-12T16:15:01.197670+00:00",
+      "message_id": 1561,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ANigeria_studies%3B_or%2C_the_religious_and_political_system_of_the_Yoruba.djvu",
+      "image_credit": "Wikimedia Commons · Richard Edward Dennett · Public domain"
+    },
+    "GHC-DEC-12-07": {
+      "published_at": "2026-12-12T16:15:05.757542+00:00",
+      "message_id": 1562,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_Federal_and_state_constitutions_v2.djvu",
+      "image_credit": "Wikimedia Commons · Francis Newton Thorpe · Public domain"
+    },
+    "GHC-DEC-12-08": {
+      "published_at": "2026-12-12T16:15:10.437302+00:00",
+      "message_id": 1563,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-12-09": {
+      "published_at": "2026-12-12T16:15:14.769940+00:00",
+      "message_id": 1564,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/USS_Panay_incident",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-12-10": {
+      "published_at": "2026-12-12T16:15:19.563467+00:00",
+      "message_id": 1565,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
     }
   },
   "runs": [
-    {
-      "date": "2026-10-22",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-22",
       "batch_index": 2,
@@ -10497,6 +10561,12 @@
     {
       "date": "2026-12-12",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-12",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
