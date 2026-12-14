@@ -10177,15 +10177,79 @@
       "send_mode": "card_rich",
       "image_page": "",
       "image_credit": ""
+    },
+    "GHC-DEC-14-01": {
+      "published_at": "2026-12-14T16:32:16.722499+00:00",
+      "message_id": 1596,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-14-02": {
+      "published_at": "2026-12-14T16:32:41.726130+00:00",
+      "message_id": 1597,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Racial_segregation_in_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-14-03": {
+      "published_at": "2026-12-14T16:32:45.188263+00:00",
+      "message_id": 1598,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AFirst_part_of_Finland_series_The_Winter_War_%2834868887994%29.png",
+      "image_credit": "Wikimedia Commons · Cassowary Colorizations · CC BY 2.0"
+    },
+    "GHC-DEC-14-04": {
+      "published_at": "2026-12-14T16:33:29.655190+00:00",
+      "message_id": 1599,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/France_and_NATO",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-14-05": {
+      "published_at": "2026-12-14T16:33:33.927131+00:00",
+      "message_id": 1600,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Queen_Elizabeth_the_Queen_Mother",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-14-06": {
+      "published_at": "2026-12-14T16:33:37.781766+00:00",
+      "message_id": 1601,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-14-07": {
+      "published_at": "2026-12-14T16:33:41.833114+00:00",
+      "message_id": 1602,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AMurder_of_Sidonio_Pais_at_Lisboa-Rossio_Railway_Station.jpg",
+      "image_credit": "Wikimedia Commons · Unknown authorUnknown author · Public domain"
+    },
+    "GHC-DEC-14-08": {
+      "published_at": "2026-12-14T16:33:46.011257+00:00",
+      "message_id": 1603,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-14-09": {
+      "published_at": "2026-12-14T16:34:50.327546+00:00",
+      "message_id": 1604,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-14-10": {
+      "published_at": "2026-12-14T16:34:55.445103+00:00",
+      "message_id": 1605,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_the_United_Kingdom",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-24",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-24",
       "batch_index": 2,
@@ -10777,6 +10841,12 @@
     {
       "date": "2026-12-14",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-14",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
