@@ -10247,15 +10247,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/History_of_the_United_Kingdom",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-15-11": {
+      "published_at": "2026-12-15T08:17:31.186434+00:00",
+      "message_id": 1606,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ADecline_and_Fall_of_the_Roman_Empire_vol_5_%281897%29.djvu",
+      "image_credit": "Wikimedia Commons · Gibbon, Edward, 1737-1794; Bury, J. B. (John Bagnell), 1861-1927 · Public domain"
+    },
+    "GHC-DEC-15-12": {
+      "published_at": "2026-12-15T08:17:56.852827+00:00",
+      "message_id": 1607,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Wally_Schirra",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-15-13": {
+      "published_at": "2026-12-15T08:18:02.247825+00:00",
+      "message_id": 1608,
+      "send_mode": "photo_fallback",
+      "image_page": "https://en.wikipedia.org/wiki/Richard_Paul_Pavlick",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-15-14": {
+      "published_at": "2026-12-15T08:18:48.822311+00:00",
+      "message_id": 1609,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Capital_punishment",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-15-15": {
+      "published_at": "2026-12-15T08:18:59.443242+00:00",
+      "message_id": 1610,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Territorial_evolution_of_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-15-16": {
+      "published_at": "2026-12-15T08:19:03.690030+00:00",
+      "message_id": 1611,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-15-17": {
+      "published_at": "2026-12-15T08:19:09.197550+00:00",
+      "message_id": 1612,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Eichmann_trial",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-15-18": {
+      "published_at": "2026-12-15T08:19:13.964775+00:00",
+      "message_id": 1613,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-15-19": {
+      "published_at": "2026-12-15T08:19:18.226962+00:00",
+      "message_id": 1614,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-15-20": {
+      "published_at": "2026-12-15T08:20:23.249864+00:00",
+      "message_id": 1615,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Iraq_War",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-24",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-25",
       "batch_index": 1,
@@ -10847,6 +10911,12 @@
     {
       "date": "2026-12-14",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-15",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
