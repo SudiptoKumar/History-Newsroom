@@ -10317,15 +10317,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Iraq_War",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-01": {
+      "published_at": "2026-12-15T20:57:23.161232+00:00",
+      "message_id": 1616,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-16-02": {
+      "published_at": "2026-12-15T20:57:49.105809+00:00",
+      "message_id": 1617,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Greece_in_the_Balkan_Wars",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-03": {
+      "published_at": "2026-12-15T20:57:54.199340+00:00",
+      "message_id": 1618,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Western_theater_of_the_American_Civil_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-04": {
+      "published_at": "2026-12-15T20:58:37.883504+00:00",
+      "message_id": 1619,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AVictor_Hugo_-_Notre_Dame_de_Paris_%28tr._Haynes%2C_1902%29.djvu",
+      "image_credit": "Wikimedia Commons · Victor Hugo · Public domain"
+    },
+    "GHC-DEC-16-05": {
+      "published_at": "2026-12-15T20:59:41.389189+00:00",
+      "message_id": 1620,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_Transvaal_war%3B_a_lecture_delivered_in_the_University_of_Cambridge_on_9th_November%2C_1899.djvu",
+      "image_credit": "Wikimedia Commons · John Westlake · Public domain"
+    },
+    "GHC-DEC-16-06": {
+      "published_at": "2026-12-15T20:59:45.283379+00:00",
+      "message_id": 1621,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Imjin_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-07": {
+      "published_at": "2026-12-15T20:59:48.933416+00:00",
+      "message_id": 1622,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-08": {
+      "published_at": "2026-12-15T20:59:53.436955+00:00",
+      "message_id": 1623,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-16-09": {
+      "published_at": "2026-12-15T20:59:57.253448+00:00",
+      "message_id": 1624,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/National_day",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-10": {
+      "published_at": "2026-12-15T21:00:01.025406+00:00",
+      "message_id": 1625,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
     }
   },
   "runs": [
-    {
-      "date": "2026-10-25",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-25",
       "batch_index": 2,
@@ -10917,6 +10981,12 @@
     {
       "date": "2026-12-15",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-16",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
