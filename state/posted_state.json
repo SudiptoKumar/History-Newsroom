@@ -10387,15 +10387,79 @@
       "send_mode": "card_rich",
       "image_page": "",
       "image_credit": ""
+    },
+    "GHC-DEC-16-11": {
+      "published_at": "2026-12-16T04:56:29.605621+00:00",
+      "message_id": 1626,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/2010_Pichilemu_earthquakes",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-12": {
+      "published_at": "2026-12-16T04:56:59.110997+00:00",
+      "message_id": 1627,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-13": {
+      "published_at": "2026-12-16T04:57:02.471228+00:00",
+      "message_id": 1628,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-16-14": {
+      "published_at": "2026-12-16T04:57:06.054221+00:00",
+      "message_id": 1629,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AFootball_Our_Winter_Game.djvu",
+      "image_credit": "Wikimedia Commons · Charles William Alcock (1842–1907) · Public domain"
+    },
+    "GHC-DEC-16-15": {
+      "published_at": "2026-12-16T04:57:50.919995+00:00",
+      "message_id": 1630,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-16": {
+      "published_at": "2026-12-16T04:57:55.281440+00:00",
+      "message_id": 1631,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Romanian_revolution",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-17": {
+      "published_at": "2026-12-16T04:57:59.989304+00:00",
+      "message_id": 1632,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Seven_Years%27_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-18": {
+      "published_at": "2026-12-16T04:58:04.454702+00:00",
+      "message_id": 1633,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1826",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-16-19": {
+      "published_at": "2026-12-16T04:59:08.480222+00:00",
+      "message_id": 1634,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-16-20": {
+      "published_at": "2026-12-16T04:59:12.862785+00:00",
+      "message_id": 1635,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AHouse_damage_Scarborough_1914_IWM_Q_53477.jpg",
+      "image_credit": "Wikimedia Commons · not stated · Public domain"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-25",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-26",
       "batch_index": 1,
@@ -10987,6 +11051,12 @@
     {
       "date": "2026-12-16",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-16",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
