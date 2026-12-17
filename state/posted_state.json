@@ -10601,12 +10601,6 @@
   },
   "runs": [
     {
-      "date": "2026-10-27",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
-    {
       "date": "2026-10-28",
       "batch_index": 1,
       "selected": 10,
@@ -11199,6 +11193,12 @@
       "batch_index": 1,
       "selected": 10,
       "published_now": 10
+    },
+    {
+      "date": "2026-12-17",
+      "batch_index": 2,
+      "selected": 10,
+      "published_now": 0
     }
   ]
 }
