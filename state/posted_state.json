@@ -10527,15 +10527,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Siege_of_Godesberg",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-17-01": {
+      "published_at": "2026-12-17T07:53:13.945310+00:00",
+      "message_id": 1646,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Black_genocide_in_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-17-02": {
+      "published_at": "2026-12-17T07:53:38.735873+00:00",
+      "message_id": 1647,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-17-03": {
+      "published_at": "2026-12-17T07:53:43.590426+00:00",
+      "message_id": 1648,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Bhagat_Singh",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-17-04": {
+      "published_at": "2026-12-17T07:55:27.900492+00:00",
+      "message_id": 1649,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Politics_of_the_Democratic_Republic_of_the_Congo",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-17-05": {
+      "published_at": "2026-12-17T07:55:32.752944+00:00",
+      "message_id": 1650,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-17-06": {
+      "published_at": "2026-12-17T07:55:36.058048+00:00",
+      "message_id": 1651,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-17-07": {
+      "published_at": "2026-12-17T07:55:39.924397+00:00",
+      "message_id": 1652,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Battle_of_the_River_Plate",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-17-08": {
+      "published_at": "2026-12-17T07:55:44.715757+00:00",
+      "message_id": 1653,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Ulysses_S._Grant_and_the_American_Civil_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-17-09": {
+      "published_at": "2026-12-17T07:55:48.945604+00:00",
+      "message_id": 1654,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Romanian_revolution",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-17-10": {
+      "published_at": "2026-12-17T07:55:56.209234+00:00",
+      "message_id": 1655,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_Brazil_(1985%E2%80%93present)",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-27",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-27",
       "batch_index": 2,
@@ -11127,6 +11191,12 @@
     {
       "date": "2026-12-17",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-17",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
