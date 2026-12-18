@@ -10597,15 +10597,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/History_of_Brazil_(1985%E2%80%93present)",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-01": {
+      "published_at": "2026-12-18T07:27:39.280487+00:00",
+      "message_id": 1656,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AAdmirals_of_the_British_Navy.djvu",
+      "image_credit": "Wikimedia Commons · Francis Dodd · Public domain"
+    },
+    "GHC-DEC-18-02": {
+      "published_at": "2026-12-18T07:28:04.349970+00:00",
+      "message_id": 1657,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Chadian_Civil_War_(2005%E2%80%932010)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-03": {
+      "published_at": "2026-12-18T07:28:10.851811+00:00",
+      "message_id": 1658,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-18-04": {
+      "published_at": "2026-12-18T07:28:56.261615+00:00",
+      "message_id": 1659,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Territorial_evolution_of_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-05": {
+      "published_at": "2026-12-18T07:29:00.557567+00:00",
+      "message_id": 1660,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/European_theatre_of_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-06": {
+      "published_at": "2026-12-18T07:29:05.286549+00:00",
+      "message_id": 1661,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1969_in_the_Vietnam_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-07": {
+      "published_at": "2026-12-18T07:29:11.137216+00:00",
+      "message_id": 1662,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1620s",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-08": {
+      "published_at": "2026-12-18T07:29:17.676411+00:00",
+      "message_id": 1663,
+      "send_mode": "photo_fallback",
+      "image_page": "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-09": {
+      "published_at": "2026-12-18T07:29:21.852606+00:00",
+      "message_id": 1664,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Soyuz_13",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-10": {
+      "published_at": "2026-12-18T07:30:28.665301+00:00",
+      "message_id": 1665,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Yuan_dynasty",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-28",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-28",
       "batch_index": 2,
@@ -11199,6 +11263,12 @@
       "batch_index": 2,
       "selected": 10,
       "published_now": 0
+    },
+    {
+      "date": "2026-12-18",
+      "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
     }
   ]
 }
