@@ -10667,15 +10667,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Yuan_dynasty",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-11": {
+      "published_at": "2026-12-18T16:36:48.855155+00:00",
+      "message_id": 1666,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_Novels_and_Other_Works_of_Lyof_N._Tolsto%C3%AF-v20.djvu",
+      "image_credit": "Wikimedia Commons · Leo Tolstoy · Public domain"
+    },
+    "GHC-DEC-18-12": {
+      "published_at": "2026-12-18T16:37:14.846129+00:00",
+      "message_id": 1667,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-18-13": {
+      "published_at": "2026-12-18T16:37:19.160259+00:00",
+      "message_id": 1668,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/George-%C3%89tienne_Cartier",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-14": {
+      "published_at": "2026-12-18T16:38:02.928942+00:00",
+      "message_id": 1669,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-18-15": {
+      "published_at": "2026-12-18T16:38:06.123634+00:00",
+      "message_id": 1670,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Communications_satellite",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-16": {
+      "published_at": "2026-12-18T16:38:09.247316+00:00",
+      "message_id": 1671,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Tourism_in_the_United_Arab_Emirates",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-17": {
+      "published_at": "2026-12-18T16:38:12.923296+00:00",
+      "message_id": 1672,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-18-18": {
+      "published_at": "2026-12-18T16:38:16.924287+00:00",
+      "message_id": 1673,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1655",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-19": {
+      "published_at": "2026-12-18T16:39:20.258249+00:00",
+      "message_id": 1674,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1977_in_aviation",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-18-20": {
+      "published_at": "2026-12-18T16:39:23.083204+00:00",
+      "message_id": 1675,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1977_in_aviation",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-28",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-29",
       "batch_index": 1,
@@ -11267,6 +11331,12 @@
     {
       "date": "2026-12-18",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-18",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
