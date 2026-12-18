@@ -25,6 +25,7 @@ Dataset-first history channel: real historical photographs with concise reader-f
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Today in History phone screenshot" width="300" /> |
 
+
 </div>
 
 ## V1 changes
@@ -181,12 +182,11 @@ TodayInHistoryBot/
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
@@ -196,14 +196,13 @@ TodayInHistoryBot/
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh today in history stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh today in history stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
