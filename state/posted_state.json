@@ -10807,15 +10807,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Modern_liberalism_in_the_United_States",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-19-11": {
+      "published_at": "2026-12-19T15:41:03.836912+00:00",
+      "message_id": 1686,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-19-12": {
+      "published_at": "2026-12-19T15:41:27.448272+00:00",
+      "message_id": 1687,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ABataille_de_Hanoi_1946_La_reconqu%C3%AAte.jpg",
+      "image_credit": "Wikimedia Commons · Jeanfrancois.mouragues · Public domain"
+    },
+    "GHC-DEC-19-13": {
+      "published_at": "2026-12-19T15:41:31.635827+00:00",
+      "message_id": 1688,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-19-14": {
+      "published_at": "2026-12-19T15:42:16.771088+00:00",
+      "message_id": 1689,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_Space_Shuttle_missions",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-19-15": {
+      "published_at": "2026-12-19T15:42:19.841947+00:00",
+      "message_id": 1690,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ADictionary_of_National_Biography_volume_25.djvu",
+      "image_credit": "Wikimedia Commons · Leslie Stephen · Public domain"
+    },
+    "GHC-DEC-19-16": {
+      "published_at": "2026-12-19T15:42:26.100963+00:00",
+      "message_id": 1691,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_modern_Greece",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-19-17": {
+      "published_at": "2026-12-19T15:42:30.048841+00:00",
+      "message_id": 1692,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-19-18": {
+      "published_at": "2026-12-19T15:43:34.583428+00:00",
+      "message_id": 1693,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-19-19": {
+      "published_at": "2026-12-19T15:43:38.193470+00:00",
+      "message_id": 1694,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-19-20": {
+      "published_at": "2026-12-19T15:43:41.124443+00:00",
+      "message_id": 1695,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ASimbor_sketch.png",
+      "image_credit": "Wikimedia Commons · Lubiesque · CC BY-SA 4.0"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-29",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-30",
       "batch_index": 1,
@@ -11407,6 +11471,12 @@
     {
       "date": "2026-12-19",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-19",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
