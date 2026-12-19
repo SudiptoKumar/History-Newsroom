@@ -10737,15 +10737,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/1977_in_aviation",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-19-01": {
+      "published_at": "2026-12-19T07:09:56.988979+00:00",
+      "message_id": 1676,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-19-02": {
+      "published_at": "2026-12-19T07:10:21.320832+00:00",
+      "message_id": 1677,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-19-03": {
+      "published_at": "2026-12-19T07:10:28.298837+00:00",
+      "message_id": 1678,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/War_of_the_Austrian_Succession",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-19-04": {
+      "published_at": "2026-12-19T07:12:12.760108+00:00",
+      "message_id": 1679,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Independence_Day_(India)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-19-05": {
+      "published_at": "2026-12-19T07:12:18.139900+00:00",
+      "message_id": 1680,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1688_invasion_of_England",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-19-06": {
+      "published_at": "2026-12-19T07:12:23.493867+00:00",
+      "message_id": 1681,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_German_element_in_the_war_of_American_independence.djvu",
+      "image_credit": "Wikimedia Commons · George Washington Greene · Public domain"
+    },
+    "GHC-DEC-19-07": {
+      "published_at": "2026-12-19T07:12:27.419891+00:00",
+      "message_id": 1682,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AA_popular_history_of_France%2C_from_the_earliest_times%2C_vol._3.djvu",
+      "image_credit": "Wikimedia Commons · François Guizot · Public domain"
+    },
+    "GHC-DEC-19-08": {
+      "published_at": "2026-12-19T07:12:32.337094+00:00",
+      "message_id": 1683,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Ky%C3%B6sti_Kallio",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-19-09": {
+      "published_at": "2026-12-19T07:12:35.899580+00:00",
+      "message_id": 1684,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-19-10": {
+      "published_at": "2026-12-19T07:12:41.365473+00:00",
+      "message_id": 1685,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Modern_liberalism_in_the_United_States",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-29",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-29",
       "batch_index": 2,
@@ -11337,6 +11401,12 @@
     {
       "date": "2026-12-18",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-19",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
