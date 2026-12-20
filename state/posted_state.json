@@ -10947,15 +10947,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/File%3ANZ_Division_War_Diary_%2813273785255%29.jpg",
       "image_credit": "Wikimedia Commons · Archives New Zealand from New Zealand · CC BY-SA 2.0"
+    },
+    "GHC-DEC-20-11": {
+      "published_at": "2026-12-20T15:57:13.100584+00:00",
+      "message_id": 1706,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Outline_of_the_Red_Terror_(Russia)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-12": {
+      "published_at": "2026-12-20T15:57:38.476611+00:00",
+      "message_id": 1707,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Timeline_of_World_War_II_(1942)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-13": {
+      "published_at": "2026-12-20T15:57:43.371551+00:00",
+      "message_id": 1708,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/United_States_invasion_of_Panama",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-14": {
+      "published_at": "2026-12-20T15:58:27.295326+00:00",
+      "message_id": 1709,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/2007",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-15": {
+      "published_at": "2026-12-20T15:58:31.500571+00:00",
+      "message_id": 1710,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-20-16": {
+      "published_at": "2026-12-20T15:58:36.123538+00:00",
+      "message_id": 1711,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_disasters_in_the_United_States_by_death_toll",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-17": {
+      "published_at": "2026-12-20T15:58:40.290217+00:00",
+      "message_id": 1712,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/American_Airlines_Flight_965",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-18": {
+      "published_at": "2026-12-20T15:58:43.721560+00:00",
+      "message_id": 1713,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1984",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-19": {
+      "published_at": "2026-12-20T15:59:48.536659+00:00",
+      "message_id": 1714,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-20-20": {
+      "published_at": "2026-12-20T15:59:52.212104+00:00",
+      "message_id": 1715,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Problem_of_two_emperors",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-30",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-30",
       "batch_index": 2,
@@ -11547,6 +11611,12 @@
     {
       "date": "2026-12-20",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-20",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
