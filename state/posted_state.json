@@ -10877,15 +10877,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/File%3ASimbor_sketch.png",
       "image_credit": "Wikimedia Commons · Lubiesque · CC BY-SA 4.0"
+    },
+    "GHC-DEC-20-01": {
+      "published_at": "2026-12-20T07:18:36.784051+00:00",
+      "message_id": 1696,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Air_warfare_of_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-02": {
+      "published_at": "2026-12-20T07:19:01.441324+00:00",
+      "message_id": 1697,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/December_1973",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-03": {
+      "published_at": "2026-12-20T07:19:05.484628+00:00",
+      "message_id": 1698,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-20-04": {
+      "published_at": "2026-12-20T07:19:50.281423+00:00",
+      "message_id": 1699,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-20-05": {
+      "published_at": "2026-12-20T07:19:54.419760+00:00",
+      "message_id": 1700,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-20-06": {
+      "published_at": "2026-12-20T07:19:58.245221+00:00",
+      "message_id": 1701,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Cambodian%E2%80%93Vietnamese_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-07": {
+      "published_at": "2026-12-20T07:20:02.651992+00:00",
+      "message_id": 1702,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Nuclear_power",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-08": {
+      "published_at": "2026-12-20T07:20:06.887892+00:00",
+      "message_id": 1703,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-09": {
+      "published_at": "2026-12-20T07:21:10.937455+00:00",
+      "message_id": 1704,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Peninsular_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-20-10": {
+      "published_at": "2026-12-20T07:21:16.622294+00:00",
+      "message_id": 1705,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ANZ_Division_War_Diary_%2813273785255%29.jpg",
+      "image_credit": "Wikimedia Commons · Archives New Zealand from New Zealand · CC BY-SA 2.0"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-30",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-30",
       "batch_index": 2,
@@ -11477,6 +11541,12 @@
     {
       "date": "2026-12-19",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-20",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
