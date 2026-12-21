@@ -11087,15 +11087,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/1826",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-22-11": {
+      "published_at": "2026-12-21T20:04:06.524126+00:00",
+      "message_id": 1726,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Islam_in_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-22-12": {
+      "published_at": "2026-12-21T20:04:10.829064+00:00",
+      "message_id": 1727,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1990",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-22-13": {
+      "published_at": "2026-12-21T20:04:36.086188+00:00",
+      "message_id": 1728,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-22-14": {
+      "published_at": "2026-12-21T20:04:39.749212+00:00",
+      "message_id": 1729,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-22-15": {
+      "published_at": "2026-12-21T20:05:32.935041+00:00",
+      "message_id": 1730,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-22-16": {
+      "published_at": "2026-12-21T20:05:37.503928+00:00",
+      "message_id": 1731,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Russo-Japanese_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-22-17": {
+      "published_at": "2026-12-21T20:05:41.884452+00:00",
+      "message_id": 1732,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/World_War_I",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-22-18": {
+      "published_at": "2026-12-21T20:05:46.966877+00:00",
+      "message_id": 1733,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/London_in_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-22-19": {
+      "published_at": "2026-12-21T20:05:51.781049+00:00",
+      "message_id": 1734,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/United_States_in_the_Vietnam_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-22-20": {
+      "published_at": "2026-12-21T20:05:55.530514+00:00",
+      "message_id": 1735,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
     }
   },
   "runs": [
-    {
-      "date": "2026-10-31",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-10-31",
       "batch_index": 2,
@@ -11687,6 +11751,12 @@
     {
       "date": "2026-12-21",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-22",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
