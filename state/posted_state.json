@@ -11017,15 +11017,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Problem_of_two_emperors",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-21-01": {
+      "published_at": "2026-12-21T08:01:47.661088+00:00",
+      "message_id": 1716,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-21-02": {
+      "published_at": "2026-12-21T08:02:14.032155+00:00",
+      "message_id": 1717,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_Nepal",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-21-03": {
+      "published_at": "2026-12-21T08:02:18.852748+00:00",
+      "message_id": 1718,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Ottoman_War_(1831%E2%80%931833)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-21-04": {
+      "published_at": "2026-12-21T08:03:03.853454+00:00",
+      "message_id": 1719,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Kennedy_Space_Center_Launch_Complex_39",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-21-05": {
+      "published_at": "2026-12-21T08:03:17.839373+00:00",
+      "message_id": 1720,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Iraq_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-21-06": {
+      "published_at": "2026-12-21T08:03:36.817991+00:00",
+      "message_id": 1721,
+      "send_mode": "card_fallback",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-21-07": {
+      "published_at": "2026-12-21T08:03:41.312038+00:00",
+      "message_id": 1722,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-21-08": {
+      "published_at": "2026-12-21T08:04:48.779502+00:00",
+      "message_id": 1723,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-21-09": {
+      "published_at": "2026-12-21T08:04:52.951646+00:00",
+      "message_id": 1724,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Medal_of_Honor",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-21-10": {
+      "published_at": "2026-12-21T08:05:28.579633+00:00",
+      "message_id": 1725,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1826",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-30",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 0
-    },
     {
       "date": "2026-10-31",
       "batch_index": 1,
@@ -11617,6 +11681,12 @@
     {
       "date": "2026-12-20",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-21",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
