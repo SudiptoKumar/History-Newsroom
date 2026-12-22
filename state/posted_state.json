@@ -11157,15 +11157,79 @@
       "send_mode": "card_rich",
       "image_page": "",
       "image_credit": ""
+    },
+    "GHC-DEC-22-01": {
+      "published_at": "2026-12-22T08:08:05.135221+00:00",
+      "message_id": 1736,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-22-02": {
+      "published_at": "2026-12-22T08:08:30.126888+00:00",
+      "message_id": 1737,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-22-03": {
+      "published_at": "2026-12-22T08:08:35.141936+00:00",
+      "message_id": 1738,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-22-04": {
+      "published_at": "2026-12-22T08:09:21.551320+00:00",
+      "message_id": 1739,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Worcester,_England",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-22-05": {
+      "published_at": "2026-12-22T08:09:26.152990+00:00",
+      "message_id": 1740,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-22-06": {
+      "published_at": "2026-12-22T08:10:30.235445+00:00",
+      "message_id": 1741,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-22-07": {
+      "published_at": "2026-12-22T08:10:34.379004+00:00",
+      "message_id": 1742,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-22-08": {
+      "published_at": "2026-12-22T08:10:39.860639+00:00",
+      "message_id": 1743,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Quang_Trung",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-22-09": {
+      "published_at": "2026-12-22T08:10:44.061512+00:00",
+      "message_id": 1744,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-22-10": {
+      "published_at": "2026-12-22T08:10:50.755664+00:00",
+      "message_id": 1745,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/2020s",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-10-31",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-01",
       "batch_index": 1,
@@ -11757,6 +11821,12 @@
     {
       "date": "2026-12-22",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-22",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
