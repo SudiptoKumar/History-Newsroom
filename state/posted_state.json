@@ -11227,15 +11227,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/2020s",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-01": {
+      "published_at": "2026-12-23T07:59:17.500850+00:00",
+      "message_id": 1746,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Timeline_of_the_French_Revolution",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-02": {
+      "published_at": "2026-12-23T07:59:43.227982+00:00",
+      "message_id": 1747,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Republicanism_in_the_United_Kingdom",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-03": {
+      "published_at": "2026-12-23T07:59:48.056755+00:00",
+      "message_id": 1748,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-23-04": {
+      "published_at": "2026-12-23T08:00:37.767397+00:00",
+      "message_id": 1749,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Death_and_funeral_of_Hassan_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-05": {
+      "published_at": "2026-12-23T08:01:42.005562+00:00",
+      "message_id": 1750,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-23-06": {
+      "published_at": "2026-12-23T08:01:52.475401+00:00",
+      "message_id": 1751,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Arauco_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-07": {
+      "published_at": "2026-12-23T08:01:56.948071+00:00",
+      "message_id": 1752,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-23-08": {
+      "published_at": "2026-12-23T08:02:00.043599+00:00",
+      "message_id": 1753,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_War_Illustrated_Album_De_Luxe%3B_the_Story_of_the_Great_European_War_Told_by_Camera%2C_Pen_and_Pencil%2C_1917_%28volume_VIII%29_-_Ending_the_First_Three_Years.djvu",
+      "image_credit": "Wikimedia Commons · Sir John Alexander Hammerton · Public domain"
+    },
+    "GHC-DEC-23-09": {
+      "published_at": "2026-12-23T08:02:04.346547+00:00",
+      "message_id": 1754,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-23-10": {
+      "published_at": "2026-12-23T08:02:09.343566+00:00",
+      "message_id": 1755,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Spillover_of_the_Soviet%E2%80%93Afghan_War_in_Pakistan",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-01",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-02",
       "batch_index": 1,
@@ -11829,6 +11893,12 @@
       "batch_index": 2,
       "selected": 10,
       "published_now": 0
+    },
+    {
+      "date": "2026-12-23",
+      "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
     }
   ]
 }
