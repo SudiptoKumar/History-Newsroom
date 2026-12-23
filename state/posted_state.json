@@ -11297,15 +11297,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Spillover_of_the_Soviet%E2%80%93Afghan_War_in_Pakistan",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-11": {
+      "published_at": "2026-12-23T17:44:01.846453+00:00",
+      "message_id": 1756,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-23-12": {
+      "published_at": "2026-12-23T17:44:24.932083+00:00",
+      "message_id": 1757,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_the_Byzantine_Empire",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-13": {
+      "published_at": "2026-12-23T17:44:32.653672+00:00",
+      "message_id": 1758,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Matthew_Ridgway",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-14": {
+      "published_at": "2026-12-23T17:45:16.845169+00:00",
+      "message_id": 1759,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/December_1972",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-15": {
+      "published_at": "2026-12-23T17:45:20.387022+00:00",
+      "message_id": 1760,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-23-16": {
+      "published_at": "2026-12-23T17:45:23.783052+00:00",
+      "message_id": 1761,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Criticism_of_the_Federal_Reserve",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-17": {
+      "published_at": "2026-12-23T17:45:28.139716+00:00",
+      "message_id": 1762,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-23-18": {
+      "published_at": "2026-12-23T17:45:33.965873+00:00",
+      "message_id": 1763,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Ten-Day_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-19": {
+      "published_at": "2026-12-23T17:46:36.836427+00:00",
+      "message_id": 1764,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/558",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-23-20": {
+      "published_at": "2026-12-23T17:46:39.707370+00:00",
+      "message_id": 1765,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
     }
   },
   "runs": [
-    {
-      "date": "2026-11-02",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-03",
       "batch_index": 2,
@@ -11897,6 +11961,12 @@
     {
       "date": "2026-12-23",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-23",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
