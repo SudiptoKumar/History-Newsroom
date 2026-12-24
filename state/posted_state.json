@@ -11437,15 +11437,79 @@
       "send_mode": "card_rich",
       "image_page": "",
       "image_credit": ""
+    },
+    "GHC-DEC-24-11": {
+      "published_at": "2026-12-24T17:32:45.411084+00:00",
+      "message_id": 1776,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Pope_John_XII",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-24-12": {
+      "published_at": "2026-12-24T17:33:09.356556+00:00",
+      "message_id": 1777,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-24-13": {
+      "published_at": "2026-12-24T17:33:13.374984+00:00",
+      "message_id": 1778,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AMr._Punch%27s_history_of_the_Great_War%2C_Graves%2C_1919.djvu",
+      "image_credit": "Wikimedia Commons · Charles Larcom Graves · Public domain"
+    },
+    "GHC-DEC-24-14": {
+      "published_at": "2026-12-24T17:33:57.814750+00:00",
+      "message_id": 1779,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Commemorative_Medal_of_the_Fiume_Expedition",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-24-15": {
+      "published_at": "2026-12-24T17:34:02.770834+00:00",
+      "message_id": 1780,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Propaganda_in_Japan_during_the_Second_Sino-Japanese_War_and_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-24-16": {
+      "published_at": "2026-12-24T17:34:08.179298+00:00",
+      "message_id": 1781,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/War_crimes_of_the_Wehrmacht",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-24-17": {
+      "published_at": "2026-12-24T17:34:12.221652+00:00",
+      "message_id": 1782,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Allied_leaders_of_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-24-18": {
+      "published_at": "2026-12-24T17:34:16.446351+00:00",
+      "message_id": 1783,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_disasters_in_the_United_States_by_death_toll",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-24-19": {
+      "published_at": "2026-12-24T17:35:20.248293+00:00",
+      "message_id": 1784,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-24-20": {
+      "published_at": "2026-12-24T17:35:23.655292+00:00",
+      "message_id": 1785,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
     }
   },
   "runs": [
-    {
-      "date": "2026-11-03",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-04",
       "batch_index": 2,
@@ -12037,6 +12101,12 @@
     {
       "date": "2026-12-24",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-24",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
