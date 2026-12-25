@@ -11577,15 +11577,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Henry_III,_Holy_Roman_Emperor",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-25-11": {
+      "published_at": "2026-12-25T17:29:46.605094+00:00",
+      "message_id": 1796,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_earthquakes_in_China",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-25-12": {
+      "published_at": "2026-12-25T17:30:10.256670+00:00",
+      "message_id": 1797,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-25-13": {
+      "published_at": "2026-12-25T17:30:14.035022+00:00",
+      "message_id": 1798,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-25-14": {
+      "published_at": "2026-12-25T17:30:58.493901+00:00",
+      "message_id": 1799,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/After_the_First_Crusade,_1099%E2%80%931146",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-25-15": {
+      "published_at": "2026-12-25T17:31:02.649519+00:00",
+      "message_id": 1800,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ATransactions_of_the_Historic_Society_of_Lancashire_and_Cheshire_for_the_year_%281855%29_%2814595294928%29.jpg",
+      "image_credit": "Wikimedia Commons · Internet Archive Book Images · No restrictions"
+    },
+    "GHC-DEC-25-16": {
+      "published_at": "2026-12-25T17:31:06.674407+00:00",
+      "message_id": 1801,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-25-17": {
+      "published_at": "2026-12-25T17:31:10.659004+00:00",
+      "message_id": 1802,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-25-18": {
+      "published_at": "2026-12-25T17:31:16.121015+00:00",
+      "message_id": 1803,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_Anglo-Saxon_England",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-25-19": {
+      "published_at": "2026-12-25T17:32:19.905627+00:00",
+      "message_id": 1804,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Coronation_of_the_Holy_Roman_Emperor",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-25-20": {
+      "published_at": "2026-12-25T17:32:25.846745+00:00",
+      "message_id": 1805,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Stephen_I_of_Hungary",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-04",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-05",
       "batch_index": 2,
@@ -12177,6 +12241,12 @@
     {
       "date": "2026-12-25",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-25",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
