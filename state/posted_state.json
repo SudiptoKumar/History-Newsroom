@@ -11507,15 +11507,79 @@
       "send_mode": "card_rich",
       "image_page": "",
       "image_credit": ""
+    },
+    "GHC-DEC-25-01": {
+      "published_at": "2026-12-25T08:17:07.297490+00:00",
+      "message_id": 1786,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-25-02": {
+      "published_at": "2026-12-25T08:17:31.751921+00:00",
+      "message_id": 1787,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_national_portrait_gallery_of_distinguished_Americans_v1_OS.djvu",
+      "image_credit": "Wikimedia Commons · ed James Herring · Public domain"
+    },
+    "GHC-DEC-25-03": {
+      "published_at": "2026-12-25T08:17:36.109735+00:00",
+      "message_id": 1788,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_the_United_States_Space_Force",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-25-04": {
+      "published_at": "2026-12-25T08:18:20.138788+00:00",
+      "message_id": 1789,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-25-05": {
+      "published_at": "2026-12-25T08:18:23.081029+00:00",
+      "message_id": 1790,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_place_of_magic_in_the_intellectual_history_of_Europe.djvu",
+      "image_credit": "Wikimedia Commons · Lynn Thorndike · Public domain"
+    },
+    "GHC-DEC-25-06": {
+      "published_at": "2026-12-25T08:18:26.909377+00:00",
+      "message_id": 1791,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1977_visit_by_Anwar_Sadat_to_Jerusalem",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-25-07": {
+      "published_at": "2026-12-25T08:18:30.579496+00:00",
+      "message_id": 1792,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-25-08": {
+      "published_at": "2026-12-25T08:18:33.878659+00:00",
+      "message_id": 1793,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-25-09": {
+      "published_at": "2026-12-25T08:19:40.533370+00:00",
+      "message_id": 1794,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Nuclear_power_debate",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-25-10": {
+      "published_at": "2026-12-25T08:19:44.330859+00:00",
+      "message_id": 1795,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Henry_III,_Holy_Roman_Emperor",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-04",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-04",
       "batch_index": 1,
@@ -12107,6 +12171,12 @@
     {
       "date": "2026-12-24",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-25",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
