@@ -11717,15 +11717,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Orange_Revolution",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-26-11": {
+      "published_at": "2026-12-26T16:46:05.590814+00:00",
+      "message_id": 1816,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Operation_Linebacker_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-26-12": {
+      "published_at": "2026-12-26T16:46:28.598148+00:00",
+      "message_id": 1817,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-26-13": {
+      "published_at": "2026-12-26T16:46:31.899409+00:00",
+      "message_id": 1818,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-26-14": {
+      "published_at": "2026-12-26T16:47:15.826105+00:00",
+      "message_id": 1819,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/International_reactions_to_the_election_of_Pope_Leo_XIV",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-26-15": {
+      "published_at": "2026-12-26T16:47:19.729253+00:00",
+      "message_id": 1820,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Italy_in_the_Middle_Ages",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-26-16": {
+      "published_at": "2026-12-26T16:47:23.671042+00:00",
+      "message_id": 1821,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3APrimacialny_palac03.jpg",
+      "image_credit": "Wikimedia Commons · Lure · CC BY-SA 3.0"
+    },
+    "GHC-DEC-26-17": {
+      "published_at": "2026-12-26T16:48:27.759006+00:00",
+      "message_id": 1822,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-26-18": {
+      "published_at": "2026-12-26T16:48:32.990883+00:00",
+      "message_id": 1823,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Second_Battle_of_Wissembourg",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-26-19": {
+      "published_at": "2026-12-26T16:48:37.550611+00:00",
+      "message_id": 1824,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Battle_of_Pu%C5%82tusk_(1806)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-26-20": {
+      "published_at": "2026-12-26T16:48:43.758212+00:00",
+      "message_id": 1825,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1862_Mankato_mass_execution",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-05",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-06",
       "batch_index": 1,
@@ -12317,6 +12381,12 @@
     {
       "date": "2026-12-26",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-26",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
