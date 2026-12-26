@@ -11647,15 +11647,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Stephen_I_of_Hungary",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-26-01": {
+      "published_at": "2026-12-26T07:56:11.219409+00:00",
+      "message_id": 1806,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Battle_of_Chickasaw_Bayou",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-26-02": {
+      "published_at": "2026-12-26T07:56:36.233549+00:00",
+      "message_id": 1807,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/George_Washington_in_the_American_Revolution",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-26-03": {
+      "published_at": "2026-12-26T07:56:40.216091+00:00",
+      "message_id": 1808,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_Old_Regime_and_the_Revolution.djvu",
+      "image_credit": "Wikimedia Commons · Alexis de Tocqueville · Public domain"
+    },
+    "GHC-DEC-26-04": {
+      "published_at": "2026-12-26T07:57:24.596550+00:00",
+      "message_id": 1809,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-26-05": {
+      "published_at": "2026-12-26T07:58:28.521907+00:00",
+      "message_id": 1810,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-26-06": {
+      "published_at": "2026-12-26T07:58:33.243563+00:00",
+      "message_id": 1811,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-26-07": {
+      "published_at": "2026-12-26T07:58:38.198779+00:00",
+      "message_id": 1812,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Battleships_in_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-26-08": {
+      "published_at": "2026-12-26T07:58:42.401564+00:00",
+      "message_id": 1813,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ACIA_World_Factbook%281982%29.djvu",
+      "image_credit": "Wikimedia Commons · United States. Central Intelligence Agency · Public domain"
+    },
+    "GHC-DEC-26-09": {
+      "published_at": "2026-12-26T07:58:46.597084+00:00",
+      "message_id": 1814,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-26-10": {
+      "published_at": "2026-12-26T07:58:50.936797+00:00",
+      "message_id": 1815,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Orange_Revolution",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-05",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-05",
       "batch_index": 1,
@@ -12247,6 +12311,12 @@
     {
       "date": "2026-12-25",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-26",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
