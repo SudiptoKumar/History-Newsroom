@@ -11857,15 +11857,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/1655",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-11": {
+      "published_at": "2026-12-27T17:16:04.569581+00:00",
+      "message_id": 1836,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Development_of_musical_theatre",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-12": {
+      "published_at": "2026-12-27T17:16:37.982563+00:00",
+      "message_id": 1837,
+      "send_mode": "card_fallback",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-27-13": {
+      "published_at": "2026-12-27T17:16:43.855209+00:00",
+      "message_id": 1838,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/International_organization",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-14": {
+      "published_at": "2026-12-27T17:16:50.275760+00:00",
+      "message_id": 1839,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1512",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-15": {
+      "published_at": "2026-12-27T17:16:55.927700+00:00",
+      "message_id": 1840,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/O%27Hare_International_Airport",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-16": {
+      "published_at": "2026-12-27T17:17:40.195476+00:00",
+      "message_id": 1841,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Scandinavian_Airlines_System_Flight_751",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-17": {
+      "published_at": "2026-12-27T17:17:45.429490+00:00",
+      "message_id": 1842,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/2006_Gaza%E2%80%93Israel_conflict",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-18": {
+      "published_at": "2026-12-27T17:17:49.565628+00:00",
+      "message_id": 1843,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Timeline_of_the_Iranian_Revolution",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-19": {
+      "published_at": "2026-12-27T17:17:54.697101+00:00",
+      "message_id": 1844,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3ARadio_City_Music_Hall_During_Christmas.jpg",
+      "image_credit": "Wikimedia Commons · Ashley98lee · CC BY-SA 4.0"
+    },
+    "GHC-DEC-27-20": {
+      "published_at": "2026-12-27T17:18:59.381320+00:00",
+      "message_id": 1845,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
     }
   },
   "runs": [
-    {
-      "date": "2026-11-06",
-      "batch_index": 2,
-      "selected": 4,
-      "published_now": 4
-    },
     {
       "date": "2026-11-07",
       "batch_index": 1,
@@ -12457,6 +12521,12 @@
     {
       "date": "2026-12-27",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-27",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
