@@ -11787,15 +11787,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/1862_Mankato_mass_execution",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-01": {
+      "published_at": "2026-12-27T07:56:17.226465+00:00",
+      "message_id": 1826,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-27-02": {
+      "published_at": "2026-12-27T07:56:41.614411+00:00",
+      "message_id": 1827,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-03": {
+      "published_at": "2026-12-27T07:56:45.661985+00:00",
+      "message_id": 1828,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-27-04": {
+      "published_at": "2026-12-27T07:58:28.950833+00:00",
+      "message_id": 1829,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_World_War_II_battles",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-05": {
+      "published_at": "2026-12-27T07:58:33.774274+00:00",
+      "message_id": 1830,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Assassination_of_Benazir_Bhutto",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-06": {
+      "published_at": "2026-12-27T07:58:37.277555+00:00",
+      "message_id": 1831,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-27-07": {
+      "published_at": "2026-12-27T07:58:40.775490+00:00",
+      "message_id": 1832,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/2007",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-27-08": {
+      "published_at": "2026-12-27T07:58:44.788942+00:00",
+      "message_id": 1833,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-27-09": {
+      "published_at": "2026-12-27T07:58:48.496104+00:00",
+      "message_id": 1834,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-27-10": {
+      "published_at": "2026-12-27T07:58:51.972716+00:00",
+      "message_id": 1835,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1655",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-06",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-06",
       "batch_index": 2,
@@ -12387,6 +12451,12 @@
     {
       "date": "2026-12-26",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-27",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
