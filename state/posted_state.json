@@ -11997,15 +11997,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_Presidents_of_the_United_States%2C_1789-1914%2C_v._II.djvu",
       "image_credit": "Wikimedia Commons · James Grant Wilson (editor) · Public domain"
+    },
+    "GHC-DEC-29-11": {
+      "published_at": "2026-12-28T21:21:45.264877+00:00",
+      "message_id": 1856,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_treaties_of_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-12": {
+      "published_at": "2026-12-28T21:22:10.246385+00:00",
+      "message_id": 1857,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Washington_Naval_Treaty",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-13": {
+      "published_at": "2026-12-28T21:22:14.470038+00:00",
+      "message_id": 1858,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-29-14": {
+      "published_at": "2026-12-28T21:22:59.586450+00:00",
+      "message_id": 1859,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-15": {
+      "published_at": "2026-12-28T21:23:04.705498+00:00",
+      "message_id": 1860,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Constitution_of_the_Irish_Free_State",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-16": {
+      "published_at": "2026-12-28T21:23:10.541533+00:00",
+      "message_id": 1861,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_the_Czech_lands",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-17": {
+      "published_at": "2026-12-28T21:23:15.368558+00:00",
+      "message_id": 1862,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_landmark_of_freedom.djvu",
+      "image_credit": "Wikimedia Commons · Sumner, Charles, 1811-1874 · Public domain"
+    },
+    "GHC-DEC-29-18": {
+      "published_at": "2026-12-28T21:23:20.285470+00:00",
+      "message_id": 1863,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Miami_International_Airport",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-19": {
+      "published_at": "2026-12-28T21:24:24.656833+00:00",
+      "message_id": 1864,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-29-20": {
+      "published_at": "2026-12-28T21:24:29.870982+00:00",
+      "message_id": 1865,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Muhammad_Iqbal",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-07",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-08",
       "batch_index": 1,
@@ -12597,6 +12661,12 @@
     {
       "date": "2026-12-28",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-29",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
