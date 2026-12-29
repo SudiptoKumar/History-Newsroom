@@ -12067,15 +12067,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Muhammad_Iqbal",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-01": {
+      "published_at": "2026-12-29T08:55:02.801161+00:00",
+      "message_id": 1866,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Western_theater_of_the_American_Civil_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-02": {
+      "published_at": "2026-12-29T08:55:28.175743+00:00",
+      "message_id": 1867,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Guatemalan_Civil_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-03": {
+      "published_at": "2026-12-29T08:55:33.048487+00:00",
+      "message_id": 1868,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_the_Church_of_England",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-04": {
+      "published_at": "2026-12-29T08:56:18.520811+00:00",
+      "message_id": 1869,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Southern_theater_of_the_American_Revolutionary_War",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-05": {
+      "published_at": "2026-12-29T08:57:23.806921+00:00",
+      "message_id": 1870,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/HMS_Java_(1811)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-06": {
+      "published_at": "2026-12-29T08:57:27.539226+00:00",
+      "message_id": 1871,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-29-07": {
+      "published_at": "2026-12-29T08:57:31.402070+00:00",
+      "message_id": 1872,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Netherlands_in_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-29-08": {
+      "published_at": "2026-12-29T08:57:34.664433+00:00",
+      "message_id": 1873,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-29-09": {
+      "published_at": "2026-12-29T08:57:37.971306+00:00",
+      "message_id": 1874,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-29-10": {
+      "published_at": "2026-12-29T08:57:42.004006+00:00",
+      "message_id": 1875,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Cambodian_genocide",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-08",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-08",
       "batch_index": 2,
@@ -12667,6 +12731,12 @@
     {
       "date": "2026-12-29",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-29",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
