@@ -12137,15 +12137,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Cambodian_genocide",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-11": {
+      "published_at": "2026-12-29T18:30:37.073492+00:00",
+      "message_id": 1876,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-30-12": {
+      "published_at": "2026-12-29T18:31:01.785873+00:00",
+      "message_id": 1877,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-30-13": {
+      "published_at": "2026-12-29T18:31:05.970883+00:00",
+      "message_id": 1878,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-30-14": {
+      "published_at": "2026-12-29T18:31:51.300077+00:00",
+      "message_id": 1879,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Netaji_Subhas_Chandra_Bose_International_Airport",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-15": {
+      "published_at": "2026-12-29T18:31:55.787658+00:00",
+      "message_id": 1880,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-30-16": {
+      "published_at": "2026-12-29T18:32:00.286115+00:00",
+      "message_id": 1881,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AEarly_History_St_Louis_and_Missouri.djvu",
+      "image_credit": "Wikimedia Commons · Edwin H. Shepard · Public domain"
+    },
+    "GHC-DEC-30-17": {
+      "published_at": "2026-12-29T18:32:05.019624+00:00",
+      "message_id": 1882,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Golden_Age_of_Jewish_culture_in_Spain",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-18": {
+      "published_at": "2026-12-29T18:32:10.335966+00:00",
+      "message_id": 1883,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1813_in_the_United_Kingdom",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-19": {
+      "published_at": "2026-12-29T18:33:17.126219+00:00",
+      "message_id": 1884,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/December_1905",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-20": {
+      "published_at": "2026-12-29T18:33:20.960218+00:00",
+      "message_id": 1885,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AA-Swedish-Red-Cross-facility-on-the-second-Italo-Ethiopian-War-391759100238.jpg",
+      "image_credit": "Wikimedia Commons · Unknown photographerUnknown photographer · Public domain"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-08",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-09",
       "batch_index": 1,
@@ -12737,6 +12801,12 @@
     {
       "date": "2026-12-29",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-30",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
