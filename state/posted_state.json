@@ -12207,15 +12207,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://commons.wikimedia.org/wiki/File%3AA-Swedish-Red-Cross-facility-on-the-second-Italo-Ethiopian-War-391759100238.jpg",
       "image_credit": "Wikimedia Commons · Unknown photographerUnknown photographer · Public domain"
+    },
+    "GHC-DEC-30-01": {
+      "published_at": "2026-12-30T08:46:53.392754+00:00",
+      "message_id": 1886,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Catalan_Republic_(1640%E2%80%931641)",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-02": {
+      "published_at": "2026-12-30T08:47:20.164351+00:00",
+      "message_id": 1887,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Michael_I_of_Romania",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-03": {
+      "published_at": "2026-12-30T08:47:24.642141+00:00",
+      "message_id": 1888,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AHundred_years_war_collage.jpg",
+      "image_credit": "Wikimedia Commons · Blaue Max · CC BY-SA 4.0"
+    },
+    "GHC-DEC-30-04": {
+      "published_at": "2026-12-30T08:48:27.304268+00:00",
+      "message_id": 1889,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Wars_of_the_Roses",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-05": {
+      "published_at": "2026-12-30T08:48:31.788908+00:00",
+      "message_id": 1890,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-06": {
+      "published_at": "2026-12-30T08:49:37.039712+00:00",
+      "message_id": 1891,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-30-07": {
+      "published_at": "2026-12-30T08:49:41.246484+00:00",
+      "message_id": 1892,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Coronation_of_the_Hungarian_monarch",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-08": {
+      "published_at": "2026-12-30T08:49:46.098751+00:00",
+      "message_id": 1893,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Tony_Serra",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-09": {
+      "published_at": "2026-12-30T08:49:50.602432+00:00",
+      "message_id": 1894,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Battle_of_Glenmama",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-30-10": {
+      "published_at": "2026-12-30T08:49:56.039849+00:00",
+      "message_id": 1895,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-09",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-10",
       "batch_index": 2,
@@ -12807,6 +12871,12 @@
     {
       "date": "2026-12-30",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-30",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
