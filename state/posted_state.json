@@ -12277,15 +12277,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
       "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-31-11": {
+      "published_at": "2026-12-30T18:16:50.356634+00:00",
+      "message_id": 1896,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-31-12": {
+      "published_at": "2026-12-30T18:17:15.696631+00:00",
+      "message_id": 1897,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/New_York_City_Police_Department_corruption_and_misconduct",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-31-13": {
+      "published_at": "2026-12-30T18:17:20.073168+00:00",
+      "message_id": 1898,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_the_Russian_Federation",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-31-14": {
+      "published_at": "2026-12-30T18:18:03.832736+00:00",
+      "message_id": 1899,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Supersonic_transport",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-31-15": {
+      "published_at": "2026-12-30T18:18:07.263708+00:00",
+      "message_id": 1900,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/406",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-31-16": {
+      "published_at": "2026-12-30T18:18:10.811475+00:00",
+      "message_id": 1901,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Mozaffar_ad-Din_Shah_Qajar",
+      "image_credit": "Wikipedia"
+    },
+    "GHC-DEC-31-17": {
+      "published_at": "2026-12-30T18:18:14.329549+00:00",
+      "message_id": 1902,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AThe_Corps_of_Engineers_-_the_war_against_Germany.djvu",
+      "image_credit": "Wikimedia Commons · 1939- Alfred M. Beck · Public domain"
+    },
+    "GHC-DEC-31-18": {
+      "published_at": "2026-12-30T18:18:17.869412+00:00",
+      "message_id": 1903,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-31-19": {
+      "published_at": "2026-12-30T18:19:21.953919+00:00",
+      "message_id": 1904,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "GHC-DEC-31-20": {
+      "published_at": "2026-12-30T18:19:27.248539+00:00",
+      "message_id": 1905,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Muhammadu_Buhari",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-10",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-10",
       "batch_index": 1,
@@ -12877,6 +12941,12 @@
     {
       "date": "2026-12-30",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2026-12-31",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
