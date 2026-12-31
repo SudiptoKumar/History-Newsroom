@@ -12417,15 +12417,79 @@
       "send_mode": "card_rich",
       "image_page": "",
       "image_credit": ""
+    },
+    "JAN-01-01": {
+      "published_at": "2026-12-31T18:24:24.701095+00:00",
+      "message_id": 1916,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Muhammad_Ali_of_Egypt",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-05": {
+      "published_at": "2026-12-31T18:24:48.327829+00:00",
+      "message_id": 1917,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Western_Hemisphere",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-11": {
+      "published_at": "2026-12-31T18:24:53.058782+00:00",
+      "message_id": 1918,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Catholic_Church_in_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-16": {
+      "published_at": "2026-12-31T18:25:37.244067+00:00",
+      "message_id": 1919,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/France%E2%80%93United_Kingdom_relations",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-18": {
+      "published_at": "2026-12-31T18:25:41.619775+00:00",
+      "message_id": 1920,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-19": {
+      "published_at": "2026-12-31T18:25:45.520863+00:00",
+      "message_id": 1921,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Rhodesia%27s_Unilateral_Declaration_of_Independence",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-20": {
+      "published_at": "2026-12-31T18:25:49.317927+00:00",
+      "message_id": 1922,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Proclamation_of_the_People%27s_Republic_of_China",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-03": {
+      "published_at": "2026-12-31T18:25:54.261126+00:00",
+      "message_id": 1923,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Armed_Forces_of_the_Democratic_Republic_of_Afghanistan",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-15": {
+      "published_at": "2026-12-31T18:26:57.761750+00:00",
+      "message_id": 1924,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Monarchy_of_the_United_Kingdom",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-17": {
+      "published_at": "2026-12-31T18:27:01.709754+00:00",
+      "message_id": 1925,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_Pakistan_(1947%E2%80%93present)",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-11",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-11",
       "batch_index": 1,
@@ -13017,6 +13081,12 @@
     {
       "date": "2026-12-31",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2027-01-01",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
