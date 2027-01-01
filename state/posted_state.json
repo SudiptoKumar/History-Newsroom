@@ -12557,15 +12557,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/First_National_Assembly_at_Epidaurus",
       "image_credit": "Wikipedia"
+    },
+    "JAN-02-13": {
+      "published_at": "2027-01-01T18:44:20.603121+00:00",
+      "message_id": 1936,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "JAN-02-15": {
+      "published_at": "2027-01-01T18:44:47.263874+00:00",
+      "message_id": 1937,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "JAN-02-16": {
+      "published_at": "2027-01-01T18:44:58.468631+00:00",
+      "message_id": 1938,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/List_of_Padma_Vibhushan_award_recipients",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-17": {
+      "published_at": "2027-01-01T18:45:10.610768+00:00",
+      "message_id": 1939,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Crusades_of_the_15th_century",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-01": {
+      "published_at": "2027-01-01T18:45:17.820881+00:00",
+      "message_id": 1940,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "JAN-02-14": {
+      "published_at": "2027-01-01T18:46:02.735658+00:00",
+      "message_id": 1941,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "JAN-02-18": {
+      "published_at": "2027-01-01T18:46:09.100432+00:00",
+      "message_id": 1942,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "JAN-02-19": {
+      "published_at": "2027-01-01T18:46:18.702390+00:00",
+      "message_id": 1943,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AJoseph_Story%2C_Commentaries_on_the_Constitution_of_the_United_States_%281st_ed%2C_1833%2C_vol_I%29.djvu",
+      "image_credit": "Wikimedia Commons · Joseph Story · Public domain"
+    },
+    "JAN-02-20": {
+      "published_at": "2027-01-01T18:46:25.111376+00:00",
+      "message_id": 1944,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Barbarian_invasions_of_the_third_century",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-03": {
+      "published_at": "2027-01-01T18:46:29.697868+00:00",
+      "message_id": 1945,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Condor_Flugdienst_Flight_3782",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-12",
-      "batch_index": 2,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-12",
       "batch_index": 1,
@@ -13157,6 +13221,12 @@
     {
       "date": "2027-01-01",
       "batch_index": 1,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2027-01-02",
+      "batch_index": 2,
       "selected": 10,
       "published_now": 10
     }
