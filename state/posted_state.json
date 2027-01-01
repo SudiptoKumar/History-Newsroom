@@ -12487,15 +12487,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/History_of_Pakistan_(1947%E2%80%93present)",
       "image_credit": "Wikipedia"
+    },
+    "JAN-01-06": {
+      "published_at": "2027-01-01T08:59:06.842860+00:00",
+      "message_id": 1926,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Air_warfare_of_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-02": {
+      "published_at": "2027-01-01T08:59:31.977365+00:00",
+      "message_id": 1927,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/History_of_India_(1947%E2%80%93present)",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-04": {
+      "published_at": "2027-01-01T08:59:37.887936+00:00",
+      "message_id": 1928,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Neutral_Ground_of_Westchester_County_in_the_Revolutionary_War",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-07": {
+      "published_at": "2027-01-01T09:00:21.337610+00:00",
+      "message_id": 1929,
+      "send_mode": "card_rich",
+      "image_page": "",
+      "image_credit": ""
+    },
+    "JAN-01-08": {
+      "published_at": "2027-01-01T09:01:25.199852+00:00",
+      "message_id": 1930,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-09": {
+      "published_at": "2027-01-01T09:01:29.430267+00:00",
+      "message_id": 1931,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Timeline_of_the_Cold_War",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-10": {
+      "published_at": "2027-01-01T09:01:33.297722+00:00",
+      "message_id": 1932,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/File%3AEssays_on_the_Civil_War_and_Reconstruction.djvu",
+      "image_credit": "Wikimedia Commons · William Archibald Dunning · Public domain"
+    },
+    "JAN-01-12": {
+      "published_at": "2027-01-01T09:01:37.440836+00:00",
+      "message_id": 1933,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/2016_United_Nations_Secretary-General_selection",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-13": {
+      "published_at": "2027-01-01T09:01:41.513508+00:00",
+      "message_id": 1934,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/French_Republican_calendar",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-01-14": {
+      "published_at": "2027-01-01T09:01:45.452627+00:00",
+      "message_id": 1935,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/First_National_Assembly_at_Epidaurus",
+      "image_credit": "Wikipedia"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-11",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-12",
       "batch_index": 2,
@@ -13087,6 +13151,12 @@
     {
       "date": "2027-01-01",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2027-01-01",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
