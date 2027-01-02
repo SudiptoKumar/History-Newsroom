@@ -12627,15 +12627,79 @@
       "send_mode": "rich_photo",
       "image_page": "https://en.wikipedia.org/wiki/Condor_Flugdienst_Flight_3782",
       "image_credit": "Wikipedia"
+    },
+    "JAN-02-04": {
+      "published_at": "2027-01-02T08:38:36.518886+00:00",
+      "message_id": 1946,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Southern_theater_of_the_American_Revolutionary_War",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-02": {
+      "published_at": "2027-01-02T08:38:42.287367+00:00",
+      "message_id": 1947,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/1966_in_the_Vietnam_War",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-05": {
+      "published_at": "2027-01-02T08:39:09.020945+00:00",
+      "message_id": 1948,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Western_theater_of_the_American_Civil_War",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-06": {
+      "published_at": "2027-01-02T08:39:54.026828+00:00",
+      "message_id": 1949,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Moon_landing_conspiracy_theories",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-08": {
+      "published_at": "2027-01-02T08:39:59.246520+00:00",
+      "message_id": 1950,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Northwest_Indian_War",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-09": {
+      "published_at": "2027-01-02T08:41:04.309403+00:00",
+      "message_id": 1951,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Netherlands_in_World_War_II",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-10": {
+      "published_at": "2027-01-02T08:41:09.048869+00:00",
+      "message_id": 1952,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Llandaff_Cathedral",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-11": {
+      "published_at": "2027-01-02T08:41:15.581122+00:00",
+      "message_id": 1953,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Sri_Lankan_civil_war",
+      "image_credit": "Wikimedia Commons"
+    },
+    "JAN-02-12": {
+      "published_at": "2027-01-02T08:41:20.446502+00:00",
+      "message_id": 1954,
+      "send_mode": "rich_photo",
+      "image_page": "https://en.wikipedia.org/wiki/Lynching_in_the_United_States",
+      "image_credit": "Wikipedia"
+    },
+    "JAN-02-07": {
+      "published_at": "2027-01-02T08:41:27.123583+00:00",
+      "message_id": 1955,
+      "send_mode": "rich_photo",
+      "image_page": "https://commons.wikimedia.org/wiki/Category:Muhammad_Zia-ul-Haq",
+      "image_credit": "Wikimedia Commons"
     }
   },
   "runs": [
-    {
-      "date": "2026-11-12",
-      "batch_index": 1,
-      "selected": 10,
-      "published_now": 10
-    },
     {
       "date": "2026-11-13",
       "batch_index": 2,
@@ -13227,6 +13291,12 @@
     {
       "date": "2027-01-02",
       "batch_index": 2,
+      "selected": 10,
+      "published_now": 10
+    },
+    {
+      "date": "2027-01-02",
+      "batch_index": 1,
       "selected": 10,
       "published_now": 10
     }
